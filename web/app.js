@@ -4,8 +4,16 @@ import { loadImageFile, rotate, fitImage, fitPdf, findInk, fitAspect, cropAspect
 import { pdfToCanvases } from "./pdfpages.js";
 import { Cropper } from "./crop.js";
 import { sampleFor } from "./samples.js";
+import { icon, kindIcon } from "./icons.js";
 
 const $ = (sel, root = document) => root.querySelector(sel);
+
+// An icon as a DOM node, for el() children.
+function ic(name, size = 20) {
+  const t = document.createElement("template");
+  t.innerHTML = icon(name, size);
+  return t.content.firstChild;
+}
 
 function el(tag, attrs = {}, ...kids) {
   const e = document.createElement(tag);
@@ -89,6 +97,26 @@ function ruleChips(doc) {
 
 const haystack = (e) => [e.name, e.short, e.body, ...(e.exams_covered || []), ...(e.keywords || [])].join(" ").toLowerCase();
 
+const GROUP_ICON = { central: "government", banking: "bank", entrance: "entrance", documents: "documents" };
+const KIND_NAME = { photo: "photo", signature: "signature", thumb: "thumb or finger impressions", declaration: "handwritten declaration", document: "documents" };
+
+// One exam tile: name, cycle, and an icon for each kind of upload it needs.
+function examChip(e) {
+  const kinds = [...new Set(e.documents.filter((d) => d.upload).map((d) => kindIcon(kindOf(d))))];
+  return el("a", { class: "exam-chip", href: `#/${e.id}` },
+    el("strong", {}, e.short),
+    e.sub ? el("span", {}, e.sub) : null,
+    el("span", { class: "kinds", "aria-hidden": "true" }, kinds.map((k) => {
+      const node = ic(k, 17);
+      node.setAttribute("aria-hidden", "true");
+      const wrap = el("span", { title: KIND_NAME[k] });
+      wrap.append(node);
+      return wrap;
+    })),
+    el("span", { class: "sr-only" }, `Uploads: ${kinds.map((k) => KIND_NAME[k]).join(", ")}`),
+  );
+}
+
 function renderPicker(filter = "") {
   const box = $("#groups");
   box.replaceChildren();
@@ -100,20 +128,16 @@ function renderPicker(filter = "") {
     shown += exams.length;
     box.append(
       el("div", { class: "group" },
-        el("h3", {}, g.label),
-        el("div", { class: "chips" },
-          exams.map((e) =>
-            el("a", { class: "exam-chip", href: `#/${e.id}` }, el("strong", {}, e.short), e.sub ? el("span", {}, e.sub) : null),
-          ),
-        ),
+        el("h3", {}, ic(GROUP_ICON[g.id] || "custom", 18), g.label),
+        el("div", { class: "chips" }, exams.map(examChip)),
       ),
     );
   }
   box.append(
     el("div", { class: "group" },
-      el("h3", {}, "Anything else"),
+      el("h3", {}, ic("custom", 18), "Anything else"),
       el("div", { class: "chips" },
-        el("a", { class: "exam-chip custom", href: "#/custom" }, el("strong", {}, "Any other form"), el("span", {}, "Type in the sizes yourself")),
+        el("a", { class: "exam-chip custom", href: "#/custom" }, el("strong", {}, "Any other form"), el("span", {}, "Type in the sizes from your notice")),
       ),
     ),
   );
@@ -176,9 +200,11 @@ class DocCard {
 
   #build() {
     const d = this.doc;
-    const root = el("article", { class: `doc kind-${this.kind}`, id: `doc-${d.id}` });
+    const live = d.upload === false;
+    const root = el("article", { class: `doc kind-${this.kind}${live ? " live-only" : ""}`, id: `doc-${d.id}` });
     root.append(
       el("header", { class: "doc-head" },
+        el("span", { class: "doc-icon", "aria-hidden": "true" }, ic(live ? "camera" : this.pdfMode ? "document" : kindIcon(this.kind), 22)),
         el("h3", {}, d.label),
         d.required === false ? el("span", { class: "tag" }, "if it applies to you") : null,
       ),
@@ -326,6 +352,7 @@ class DocCard {
         : null,
     );
     const left = el("div", { class: "edit-left" },
+      el("p", { class: "edit-h" }, "Adjust"),
       el("p", { class: "hint" }, this.kind === "photo" || this.kind === "postcard"
         ? "Drag the box so your face fills the oval. Drag a corner to resize."
         : "Drag the box around the ink. Drag a corner to resize."),
@@ -411,6 +438,7 @@ class DocCard {
     if (!this.pageList) {
       this.pageList = el("ol", { class: "pages" });
       const left = el("div", { class: "edit-left" },
+        el("p", { class: "edit-h" }, "Pages"),
         el("p", { class: "hint" }, "Pages go into one PDF in this order. Add more pages with the button above."),
         this.pageList,
         el("div", { class: "toggles" },
@@ -525,9 +553,11 @@ class DocCard {
     }
     const allOk = checks.every((c) => c.ok);
     this.out.replaceChildren(
+      el("p", { class: "edit-h" }, "Your file"),
       el("div", { class: `preview kind-${this.kind}` }, preview),
       el("div", { class: "verdict" },
         el("p", { class: `verdict-h ${allOk ? "ok" : "bad"}` }, allOk ? "Ready to upload" : "Not ready yet"),
+        kbMeter(this.doc, r.bytes.length),
         el("ul", { class: "checks" },
           checks.map((c) =>
             el("li", { class: c.ok ? "ok" : "bad" },
@@ -546,6 +576,36 @@ class DocCard {
   }
 }
 
+// The allowed KB window as a band, with a dot where the file landed.
+// Returns null when the rule sets no KB limit.
+function kbMeter(doc, bytes) {
+  const min = doc.min_kb || 0;
+  const max = doc.max_kb;
+  if (!max && !min) return null;
+  const kb = bytes / 1024;
+  const top = Math.max(max ? max * 1.25 : min * 2, kb * 1.05);
+  const pct = (v) => `${Math.min(100, Math.max(0, (v / top) * 100)).toFixed(2)}%`;
+  const inside = kb >= min && (!max || bytes <= max * 1000);
+  const band = el("span", { class: "meter-ok" });
+  band.style.left = pct(min);
+  band.style.width = `calc(${pct(max || top)} - ${pct(min)})`;
+  const dot = el("span", { class: "meter-dot", title: `${kb.toFixed(1)} KB` });
+  dot.style.left = pct(kb);
+  const lo = el("span", {}, `${min} KB`);
+  lo.style.left = pct(min);
+  const hi = max ? el("span", {}, `${max} KB`) : null;
+  if (hi) hi.style.left = pct(max);
+  const range = max ? (min ? `${min}–${max} KB` : `up to ${max} KB`) : `at least ${min} KB`;
+  return el("div", {
+    class: `meter${inside ? "" : " bad"}`,
+    role: "img",
+    "aria-label": `${kb.toFixed(1)} KB, ${inside ? "inside" : "outside"} the allowed ${range}`,
+  },
+    el("div", { class: "meter-track" }, band, dot),
+    el("div", { class: "meter-scale" }, lo, hi),
+  );
+}
+
 // ---------- exam page ----------
 
 let cards = [];
@@ -557,10 +617,10 @@ function sourceLine(exam) {
   parts.push("Rules from ", s.url ? el("a", { href: s.url, rel: "noopener noreferrer", target: "_blank" }, label) : label);
   parts.push(`, checked ${fmtChecked(exam.checked_on || CHECKED_ON)}. `);
   parts.push(el("strong", {}, "Always confirm with your official notification."));
-  return el("p", { class: "source" }, parts);
+  return el("div", { class: "source" }, ic("source", 20), el("p", {}, parts));
 }
 
-function showExam(title, ...content) {
+function showExam(title, sub, ...content) {
   for (const c of cards) c.destroy();
   cards = [];
   const sec = $("#exam");
@@ -572,12 +632,15 @@ function showExam(title, ...content) {
         closeExam();
       } }, "← All exams"),
       el("h2", { tabindex: "-1" }, title),
+      sub ? el("p", { class: "exam-sub" }, sub) : null,
+      el("p", { class: "exam-trust" }, "Your files stay on this device. Nothing is uploaded."),
     ),
     ...content].filter(Boolean),
   );
   sec.hidden = false;
   $("#pick").hidden = true;
   $(".hero").classList.add("small");
+  $(".steps").hidden = true;
   window.scrollTo({ top: sec.offsetTop - 12, behavior: "instant" });
   $("h2", sec).focus?.();
 }
@@ -589,6 +652,7 @@ function closeExam() {
   $("#exam").replaceChildren();
   $("#pick").hidden = false;
   $(".hero").classList.remove("small");
+  $(".steps").hidden = false;
   document.title = "formfit — exam form photo, signature and PDF resizer";
 }
 
@@ -600,7 +664,8 @@ function openExam(exam) {
     list.append(card.root);
   }
   showExam(
-    exam.name,
+    exam.short,
+    exam.sub,
     exam.covers?.length ? el("p", { class: "covers" }, `Covers ${exam.covers.join(", ")}.`) : null,
     sourceLine(exam),
     exam.confidence === "low"
@@ -678,8 +743,8 @@ function openCustom() {
     el("label", { class: "toggle" }, el("input", { type: "checkbox", onchange: (e) => (val.strip = e.target.checked) }), el("span", {}, "Print name and date on the photo")),
     el("button", { class: "btn primary", type: "submit" }, "Use these rules"),
   );
-  showExam("Any other form",
-    el("p", { class: "source" }, "Type in the numbers from your form's notice. Leave a box empty if the notice doesn't say."),
+  showExam("Any other form", "Type in the numbers from your form's notice",
+    el("p", { class: "covers" }, "Leave a box empty if the notice doesn't say."),
     form,
     slot,
   );

@@ -16,6 +16,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <script src="theme.js"></script>
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,18 +24,59 @@
   <header class="top">
     <a class="brand" href="./" aria-label="formfit home"><img src="favicon.svg" alt="" width="28" height="28"><span>formfit</span></a>
     <nav>
-      <a href="#faq">How it works</a>
+      <a href="#faq">Questions</a>
       <button id="theme" class="theme-btn" type="button" aria-label="Switch theme"></button>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1>Exam form uploads that pass, first try.</h1>
-      <p class="lede">Pick your exam, add your photo, signature, thumb impression or certificates, and download files at exactly the KB, pixel size and format the form asks for.</p>
-      <p class="trust"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Everything happens on this device. Your photo, Aadhaar and marksheets are never uploaded anywhere.</p>
+      <div class="hero-copy">
+        <p class="eyebrow">For SSC, UPSC, IBPS, SBI, RRB, NEET, JEE, CUET, GATE, CAT and more</p>
+        <h1>Exam form uploads that pass, <span class="hl">first try.</span></h1>
+        <p class="lede">Pick your exam, add your photo, signature, thumb impression or certificates, and download files at exactly the KB, pixel size and format the form asks for.</p>
+        <div class="hero-cta">
+          <a class="btn primary big" href="#pick">Pick your exam</a>
+          <a class="btn big" href="#/custom">Type in your own sizes</a>
+        </div>
+        <ul class="badges">
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 5.5v6c0 4.8 3.2 8.9 7.5 10.5 4.3-1.6 7.5-5.7 7.5-10.5v-6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></svg>Nothing is uploaded</li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="m9 15 2 2 4-4.5"/></svg>Rules from official notices</li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8A15 15 0 0 1 7 6M11 5a15 15 0 0 1 11 3.8M5 12.2A10 10 0 0 1 9.4 9.8M15.6 10.4A10 10 0 0 1 19 12.2M8.5 15.6a5 5 0 0 1 7 0M12 19.5h.01M3 3l18 18"/></svg>Works offline</li>
+          <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8C10.5 4.5 6.5 4.2 6.5 6.4 6.5 8 9.5 8 12 8c2.5 0 5.5 0 5.5-1.6 0-2.2-4-1.9-5.5 1.6"/></svg>Free, no sign-up</li>
+        </ul>
+      </div>
+
+      <figure class="demo" aria-label="Example: a 3.1 MB phone photo becomes a 34.2 KB, 200 by 230 pixel JPG that passes the IBPS photo rules.">
+        <div class="demo-row demo-before" aria-hidden="true">
+          <div class="art art-big"><span class="art-body"></span><span class="art-face"></span><span class="art-hair"></span></div>
+          <div>
+            <p class="demo-k">Photo from your phone</p>
+            <p class="demo-v">3.1 MB · 3024 × 4032 px</p>
+            <p class="demo-no">✗ Rejected: too big</p>
+          </div>
+        </div>
+        <div class="demo-arrow" aria-hidden="true"><span>formfit</span></div>
+        <div class="demo-row demo-after" aria-hidden="true">
+          <div class="crop-marks"><div class="art"><span class="art-body"></span><span class="art-face"></span><span class="art-hair"></span></div></div>
+          <div class="demo-out">
+            <p class="demo-k">IBPS photo · JPG</p>
+            <p class="demo-v">34.2 KB · 200 × 230 px</p>
+            <div class="meter demo-meter">
+              <div class="meter-track"><span class="meter-ok"></span><span class="meter-dot"></span></div>
+              <div class="meter-scale"><span>20 KB</span><span>50 KB</span></div>
+            </div>
+            <p class="demo-yes">✓ Ready to upload</p>
+          </div>
+        </div>
+      </figure>
     </section>
+
+    <ol class="steps" aria-label="How formfit works">
+      <li><span class="step-n">1</span><div><strong>Pick your exam</strong><span>Every rule comes from the exam's official notice.</span></div></li>
+      <li><span class="step-n">2</span><div><strong>Add your files</strong><span>Phone photos are fine: crop, rotate, whiten the paper.</span></div></li>
+      <li><span class="step-n">3</span><div><strong>Download and upload</strong><span>Right KB, pixels and format, named the way the form wants.</span></div></li>
+    </ol>
 
     <section id="pick" class="pick" aria-labelledby="pick-h">
       <h2 id="pick-h">Which form are you filling?</h2>
@@ -48,7 +90,7 @@
     <section id="exam" class="exam" hidden aria-live="polite"></section>
 
     <section id="faq" class="faq" aria-labelledby="faq-h">
-      <h2 id="faq-h">How it works</h2>
+      <h2 id="faq-h">Questions</h2>
       <details open>
         <summary>Is it really private?</summary>
         <p>Yes. The page is plain files with no server code. Its security policy only lets it load its own files, so your browser would block any attempt to send your documents somewhere. After the first visit it works offline: turn on airplane mode and try it.</p>
@@ -73,7 +115,10 @@
   </main>
 
   <footer class="foot">
-    <p>Free and open source (MIT). Not affiliated with any exam body.</p>
+    <div class="foot-in">
+      <span class="brand small"><img src="favicon.svg" alt="" width="22" height="22"><span>formfit</span></span>
+      <p>Free and open source (MIT). Not affiliated with any exam body. Always confirm with your official notification.</p>
+    </div>
   </footer>
 
   <script type="module" src="app.js"></script>

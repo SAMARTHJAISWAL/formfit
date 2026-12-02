@@ -19,7 +19,11 @@ for (const d of ["wasm", "standard_fonts", "iccs"]) await cp(new URL(`${d}/`, pd
 await cp(new URL("LICENSE", pdfjs), new URL("vendor/LICENSE-pdfjs.txt", out));
 
 // Service worker: precache the page and its own modules (not pdf.js, fetched on first PDF use).
-const precache = ["./", ...[...web, ...src].filter((f) => /\.(html|css|js|svg|webmanifest|png)$/.test(f) && f !== "vercel.json")];
+const precache = [
+  "./",
+  ...[...web, ...src].filter((f) => /\.(html|css|js|svg|webmanifest|png)$/.test(f) && f !== "vercel.json"),
+  "fonts/bricolage-grotesque.woff2",
+];
 const hash = createHash("sha256");
 for (const f of precache.slice(1)) hash.update(await readFile(new URL(f, out)));
 const sw = (await readFile(new URL("web/sw.js", root), "utf8"))
