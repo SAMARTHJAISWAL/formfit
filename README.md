@@ -1,14 +1,14 @@
 # formfit
 
 [![CI](https://github.com/SAMARTHJAISWAL/formfit/actions/workflows/ci.yml/badge.svg)](https://github.com/SAMARTHJAISWAL/formfit/actions/workflows/ci.yml)
-[![Open formfit](https://img.shields.io/badge/open-formfit.vercel.app-1b4dd8)](https://formfit.vercel.app/)
+[![Open formfit](https://img.shields.io/badge/open-formfit-india.vercel.app-1b4dd8)](https://formfit-india.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Exam form uploads that pass, first try.** Pick your exam, add your photo, signature, thumb impression, handwritten declaration or certificates, and download files at exactly the KB, pixel size and format the form asks for.
 
-**[Open formfit →](https://formfit.vercel.app/)** Everything runs in your browser. Your photo, Aadhaar and marksheets are never uploaded.
+**[Open formfit →](https://formfit-india.vercel.app/)** Everything runs in your browser. Your photo, Aadhaar and marksheets are never uploaded.
 
-[![formfit: a photo resized to 200 × 230 px and 34 KB, marked ready to upload](web/og.png)](https://formfit.vercel.app/)
+[![formfit: a photo resized to 200 × 230 px and 34 KB, marked ready to upload](web/og.png)](https://formfit-india.vercel.app/)
 
 ## What it does
 
