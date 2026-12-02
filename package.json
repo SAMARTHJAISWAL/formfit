@@ -1,0 +1,15 @@
+{
+  "name": "formfit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Make your photo, signature, thumb impression and certificates fit any Indian exam form's upload rules. Runs in your browser; nothing is uploaded.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

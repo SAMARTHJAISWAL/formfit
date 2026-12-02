@@ -1,0 +1,8 @@
+node_modules/
+_site/
+.claude/
+.DS_Store
+scripts/e2e/shots/
+scripts/e2e/*.jpg
+scripts/e2e/*.pdf
+__pycache__/

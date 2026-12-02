@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self'; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>formfit — exam form photo, signature and PDF resizer</title>
+  <meta name="description" content="Resize your photo, signature, thumb impression and certificates to the exact KB, pixel and format rules of SSC, UPSC, NEET, JEE, IBPS, SBI and more. Runs in your browser: your documents are never uploaded.">
+  <meta property="og:title" content="formfit — make your exam form uploads pass, first try">
+  <meta property="og:description" content="Photo, signature, thumb impression and certificate PDFs at the exact KB and pixel size each exam wants. Nothing is uploaded.">
+  <meta property="og:image" content="https://formfit.vercel.app/og.png">
+  <meta property="og:url" content="https://formfit.vercel.app/">
+  <link rel="canonical" href="https://formfit.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1b4dd8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#pick">Skip to exams</a>
+  <header class="top">
+    <a class="brand" href="./" aria-label="formfit home"><img src="favicon.svg" alt="" width="28" height="28"><span>formfit</span></a>
+    <nav>
+      <a href="#faq">How it works</a>
+      <a href="https://github.com/SAMARTHJAISWAL/formfit">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Exam form uploads that pass, first try.</h1>
+      <p class="lede">Pick your exam, add your photo, signature, thumb impression or certificates, and download files at exactly the KB, pixel size and format the form asks for.</p>
+      <p class="trust"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Everything happens on this device. Your photo, Aadhaar and marksheets are never uploaded anywhere.</p>
+    </section>
+
+    <section id="pick" class="pick" aria-labelledby="pick-h">
+      <h2 id="pick-h">Which form are you filling?</h2>
+      <div class="search">
+        <input id="q" type="search" placeholder="Search: SSC, NEET, IBPS, UPSC, PAN…" autocomplete="off" aria-label="Search exams">
+      </div>
+      <div id="groups"></div>
+      <p id="no-match" class="muted" hidden>No exam matches that. Use <a href="#/custom">Any other form</a> and enter the sizes from your notice.</p>
+    </section>
+
+    <section id="exam" class="exam" hidden aria-live="polite"></section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">How it works</h2>
+      <details open>
+        <summary>Is it really private?</summary>
+        <p>Yes. The page is plain files with no server code. Its security policy only lets it load its own files, so your browser would block any attempt to send your documents somewhere. After the first visit it works offline: turn on airplane mode and try it.</p>
+      </details>
+      <details>
+        <summary>Some sites count 1 KB as 1000 bytes, others as 1024. Which does formfit use?</summary>
+        <p>Both. It aims inside the range under either count, with a small margin, so a file made for "20–50 KB" passes whichever way the form measures it.</p>
+      </details>
+      <details>
+        <summary>My signature came out below the minimum size. What happens?</summary>
+        <p>First formfit uses the highest quality, then a larger pixel size if the rule allows one. When the size is fixed (for example 140 × 60 pixels), a plain signature can't reach the minimum on its own, so formfit adds blank padding inside the file. The picture itself is unchanged, and the result says when this was done.</p>
+      </details>
+      <details>
+        <summary>What if my exam's notice says something different?</summary>
+        <p>Rules change between cycles. Each exam shows the notice its rules come from and when they were checked. If yours differs, use <a href="#/custom">Any other form</a> and type in the numbers from your notice. Always check the official notification before you submit.</p>
+      </details>
+      <details>
+        <summary>Is this an official tool?</summary>
+        <p>No. formfit isn't connected to any exam body or government department. It's a free, open-source helper.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Free and open source (MIT). Not affiliated with any exam body. <a href="https://github.com/SAMARTHJAISWAL/formfit">Source on GitHub</a>.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

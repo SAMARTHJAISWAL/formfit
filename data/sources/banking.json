@@ -1,0 +1,1611 @@
+[
+  {
+    "id": "ibps",
+    "name": "IBPS (PO/MT, Clerk, SO)",
+    "exams_covered": [
+      "IBPS PO/MT (CRP PO/MT-XVI)",
+      "IBPS Clerk / Customer Service Associate (CRP CSA-XVI)",
+      "IBPS Specialist Officers (CRP SPL-XVI)"
+    ],
+    "body": "Institute of Banking Personnel Selection",
+    "cycle": "CRP PO/MT-XVI (notification dated 01.07.2026), CRP SPL-XVI (dated 01.07.2026) and CRP CSA-XVI (dated 01.08.2026), all for vacancies of 2027-28",
+    "source": {
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "title": "Detailed Notification CRP PO/MT-XVI, Annexure III: Guidelines for Scanning and Upload of Documents",
+      "published": "2026-07-01",
+      "page": "PDF pp. 39-41 (printed pp. 36-38)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "look straight at the camera with a relaxed face; no harsh shadows, no red-eye",
+          "if wearing glasses, no reflections and eyes clearly visible",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "source says '(4.5cm × 3.5cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall",
+          "scanner resolution minimum 200 dpi, true colour",
+          "the form will not let the candidate proceed until photo and signature meet the specifications"
+        ],
+        "quote": "Photograph Image: (4.5cm × 3.5cm) ... Dimensions 200 x 230 pixels (preferred). Size of file should be between 20kb–50 kb."
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured inside the application form via webcam ('Capture Photo') or a phone via QR code; auto-uploaded, not a file the candidate prepares",
+          "look straight at the webcam/camera; photograph should be of passport size",
+          "no coloured glasses, sunglasses, cap or mask; no shadow on face, no blur, no dark/improper background"
+        ],
+        "quote": "In addition to the above photograph, candidates will also be required to capture and upload their live photograph either by using webcam or mobile phone."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "not in CAPITAL LETTERS",
+          "must be the applicant's own; a mismatch with the signature on the attendance sheet/call letter at the exam leads to disqualification",
+          "scanner resolution minimum 200 dpi"
+        ],
+        "quote": "The applicant has to sign on white paper with Black Ink pen. Dimensions 140 x 60 pixels (preferred). Size of file should be between 10kb – 20kb."
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper",
+          "no left thumb: use right thumb; no thumbs: a left-hand finger from the forefinger, then right-hand fingers, then left toe; state in the uploaded document which finger/hand/toe was used",
+          "must not be smudged or blurred"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e. 3 cm * 3 cm (Width * Height). File Size: 20 KB – 50 KB."
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English only, in the candidate's own handwriting, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "written by anybody else or in any other language makes the application invalid",
+          "candidates who cannot write may get the text typed and put their left thumb impression below it (and upload that)"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e. 10 cm * 5 cm (Width * Height) File Size: 50 KB – 100 KB"
+      },
+      {
+        "id": "ssc_certificate",
+        "label": "SSC / SSLC / 10th standard or equivalent certificate",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 500,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "A4 page size",
+          "if scanned, save as PDF of not more than 500 KB; reduce DPI / number of colours if larger",
+          "must be clear and readable"
+        ],
+        "quote": "Document must be in PDF format. Page size of the document to be A4. Size of the file should not be exceeding 500 KB."
+      },
+      {
+        "id": "writing_limitation_certificate",
+        "label": "Certificate for persons with specified disability (<40%) having difficulty in writing (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 500,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for candidates covered by RPwD Act s.2(s) but not s.2(r) who need a scribe (proforma Appendix I)",
+          "A4 page size",
+          "clause number differs by notice: J(ix) in PO, K(ix) in Clerk, I(ix) in SO"
+        ],
+        "quote": "SSC/ SSLC/ 10th Standard or Equivalent Certificate and Certificate as mentioned in Clause J (ix) for eligible candidates: Document must be in PDF format. Page size of the document to be A4."
+      }
+    ],
+    "declaration_text": "I, __________ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.",
+    "caveats": "Identical annexure text (numbers, declaration wording) in all three current notices: CSA-XVI https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf (Annexure IV, PDF pp. 55-57 / printed 52-54) and SPL-XVI https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf (Annexure III, PDF pp. 44-46 / printed 41-43). All pixel sizes are 'preferred'; the hard limits are file type and KB range. The photo pixel size (200x230, ratio 0.87) does not match the 3.5x4.5 cm print size (ratio 0.78). Application windows for these cycles are closed (PO and SO 01-21 Jul 2026, CSA 01-21 Aug 2026); the next cycle (XVII, expected mid-2027) may change. Later corrigenda (vacancy updates, PwBD notice, edit window) do not touch upload specs."
+  },
+  {
+    "id": "ibps-rrb",
+    "name": "IBPS RRB (Officer Scale I/II/III, Office Assistant)",
+    "exams_covered": [
+      "IBPS RRB Officer Scale I (PO)",
+      "IBPS RRB Officer Scale II and III",
+      "IBPS RRB Office Assistant (Multipurpose)"
+    ],
+    "body": "Institute of Banking Personnel Selection",
+    "cycle": "CRP RRBs-XV, detailed notification dated 01.09.2026 (revised PDF); corrigenda of 09.09, 15.09 and 25.09.2026 only update vacancies",
+    "source": {
+      "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf",
+      "title": "CRP RRBs-XV Notification, Annexure III: Guidelines for Scanning and Upload of Documents",
+      "published": "2026-09-01",
+      "page": "PDF pp. 58-60 (printed pp. 56-58)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "look straight at the camera with a relaxed face; no harsh shadows, no red-eye",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "source says '(4.5cm × 3.5cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall",
+          "scanner resolution minimum 200 dpi, true colour"
+        ],
+        "quote": "Photograph Image: (4.5cm × 3.5cm) ... Dimensions 200 x 230 pixels (preferred) Size of file should be between 20kb–50 kb"
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured inside the application form via webcam or a phone via QR code; auto-uploaded",
+          "no coloured glasses, sunglasses, cap or mask; no shadow, blur or dark background"
+        ],
+        "quote": "In addition to the above photograph, candidates will also be required to capture and upload their photograph either by using webcam or their mobile phone."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "not in CAPITAL LETTERS",
+          "must match the signature given at the exam, else disqualification"
+        ],
+        "quote": "The applicant has to sign on white paper with Black Ink pen. Dimensions 140 x 60 pixels (preferred) Size of file should be between 10kb – 20kb"
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper",
+          "no left thumb: right thumb, then fingers, then left toe; state which was used in the uploaded document"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e 3 cm * 3 cm (Width * Height) File Size: 20 KB – 50 KB"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English only, in the candidate's own handwriting, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "candidates who cannot write may get the text typed and put their left thumb impression below it"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e 10 cm * 5 cm (Width * Height) File Size: 50 KB – 100 KB"
+      },
+      {
+        "id": "ssc_certificate",
+        "label": "SSC / SSLC / 10th standard or equivalent certificate",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 500,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "A4 page size",
+          "if scanned, save as PDF of not more than 500 KB",
+          "must be clear and readable"
+        ],
+        "quote": "Document must be in PDF format. Page size of the document to be A4. Size of the file should not be exceeding 500 KB."
+      },
+      {
+        "id": "disability_certificate",
+        "label": "Disability certificate / UDID card (PwBD candidates, Clause J(ix))",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 500,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for eligible PwBD candidates",
+          "A4 page size"
+        ],
+        "quote": "SSC/ SSLC/ 10th Standard or Equivalent Certificate, Certificate / UDID card as mentioned in Clause J (ix) for eligible candidates ... Document must be in PDF format. ... not exceeding 500 KB."
+      },
+      {
+        "id": "writing_limitation_certificate",
+        "label": "Certificate for persons with specified disability having difficulty in writing (Clause J(x), if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 500,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for candidates covered by RPwD Act s.2(s) who need a scribe",
+          "A4 page size"
+        ],
+        "quote": "Certificate as mentioned in Clause J (x) for eligible candidates: Document must be in PDF format. Page size of the document to be A4. Size of the file should not be exceeding 500 KB."
+      }
+    ],
+    "declaration_text": "I, __________ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will submit the supporting documents as and when required.",
+    "caveats": "Same numbers as IBPS PO/Clerk/SO, but the declaration wording differs by one word ('I will submit' here vs 'I will present' in PO/Clerk/SO), and RRB adds a separate PwBD disability certificate/UDID card PDF. The PDF is a 'Revised' notification; the corrigenda only change vacancy tables. Application window is closed; the next RRB cycle (XVI, expected 2027) may change."
+  },
+  {
+    "id": "sbi-po",
+    "name": "SBI PO",
+    "exams_covered": [
+      "SBI Probationary Officers 2026-27"
+    ],
+    "body": "State Bank of India (Central Recruitment & Promotion Department)",
+    "cycle": "Advertisement No. CRPD/PO/2026-27/09 dated 18.06.2026 (online registration 18.06.2026 to 08.07.2026); corrigendum dated 01.07.2026 removed the CIBIL clause only",
+    "source": {
+      "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
+      "title": "Recruitment of Probationary Officers, Advertisement No. CRPD/PO/2026-27/09, Annexure II: Guidelines for scanning and Upload of Photograph, Signature, Left-Hand Thumb Impression & Hand-Written Declaration",
+      "published": "2026-06-18",
+      "page": "Annexure II on PDF p. 15 (printed 'Page 14 of 15'); declaration text also on PDF p. 9 (printed 'Page 8 of 15')"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "keep about 8 copies of the same photograph for later stages",
+          "source says '(4.5 cm x 3.5 cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall",
+          "scanner resolution minimum 200 dpi, true colour"
+        ],
+        "quote": "Photograph (4.5 cm x 3.5 cm): ... Dimensions 200 x 230 pixels (preferred) Size of file should be between 20kb–50 kb"
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured during registration via webcam or a phone via QR code; auto-uploaded",
+          "no coloured glasses, sunglasses, cap or mask; no shadow, blur or dark background"
+        ],
+        "quote": "Candidates will also be required to capture and upload their live photograph through webcam or mobile phone during the registration process."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "signature in CAPITAL LETTERS not accepted",
+          "used on the call letter; mismatch at the exam leads to disqualification"
+        ],
+        "quote": "Dimensions 140 x 60 pixels (preferred) Size of file should be between 10kb to 20kb Ensure that the size of the scanned image is not more than 20kb"
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left-hand thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left-hand thumb in black or blue ink on white paper",
+          "if no left-hand thumb, the right-hand thumb may be used"
+        ],
+        "quote": "File Type: jpg/jpeg Dimension: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e. 3 cm x 3 cm (Width x Height) File Size: 20 kb- 50 kb"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English, clearly, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "must be the applicant's own"
+        ],
+        "quote": "File Type: jpg/jpeg Dimension: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e. 10 cm x 5 cm (Width x Height) File Size: 50 kb- 100 kb"
+      }
+    ],
+    "declaration_text": "I________(Name of the candidate), _______(Date of Birth) hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required. The signature, photograph and left-hand thumb impression is of mine",
+    "caveats": "SBI's declaration differs from IBPS: it includes the Date of Birth and an extra sentence ('The signature, photograph and left-hand thumb impression is of mine'). SBI PO does not ask for a 10th-certificate PDF at application stage. SBI careers moved to sbi.bank.in (sbi.co.in/web/careers and bank.sbi/web/careers redirect there). Registration closed 08.07.2026; interviews were to commence from 01.12.2026. The previous cycle (CRPD/PO/2025-26/04, 23.06.2025) had the same numbers."
+  },
+  {
+    "id": "sbi-clerk",
+    "name": "SBI Clerk (Junior Associate)",
+    "exams_covered": [
+      "SBI Junior Associates (Customer Support & Sales) 2026",
+      "SBI Junior Associates special recruitment drive for SC/ST/OBC backlog vacancies 2026"
+    ],
+    "body": "State Bank of India (Central Recruitment & Promotion Department)",
+    "cycle": "Advertisement No. CRPD/CR/2026-27/17 (online registration 11.08.2026 to 31.08.2026); backlog drive CRPD/CR/SPLDRIVE/2026-27/16 has the identical annexure",
+    "source": {
+      "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+      "title": "Recruitment of Junior Associates (Customer Support & Sales), Advertisement No. CRPD/CR/2026-27/17, Annexure-II",
+      "published": null,
+      "page": "Annexure-II on PDF p. 9 ('Page 9 of 11'); declaration text also on PDF p. 7"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "keep about 8 copies of the same photograph for later stages",
+          "source says '(4.5 cm x 3.5 cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall",
+          "scanner resolution minimum 200 dpi, true colour"
+        ],
+        "quote": "(i) Photograph Image: (4.5 cm x 3.5 cm) ... Dimensions 200 x 230 pixels (preferred) Size of file should be between 20 kb–50 kb"
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured in the form via webcam or a phone via QR code; auto-uploaded",
+          "no coloured glasses, sunglasses or cap; small size photograph not to be clicked"
+        ],
+        "quote": "In addition to the above photograph, candidates will also be required to capture and upload their live photograph either by using webcam or mobile phone."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "signature in CAPITAL LETTERS not accepted",
+          "mismatch with the signature at the exam leads to disqualification"
+        ],
+        "quote": "The applicant has to sign on white paper with Black Ink pen. Dimensions 140 x 60 pixels (preferred) Size of file should be between 10 kb – 20 kb"
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper",
+          "if no left thumb, the right thumb may be used"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e. 3 cm x 3 cm (Width x Height). File Size: 20 kb – 50 kb"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English, clearly, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "must be the applicant's own"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e. 10cm x 5 cm (Width x Height) File size: 50 kb- 100 kb"
+      }
+    ],
+    "declaration_text": "I,______(Name of the candidate), Date of Birth ______, hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required. The signature, photograph and left thumb impression is of mine",
+    "caveats": "The JA advertisement PDF carries no issue date; registration ran 11.08.2026-31.08.2026 and Mains was scheduled for 26-27.11.2026. Declaration wording differs slightly from SBI PO ('I,____ (Name), Date of Birth ____,' and 'left thumb' vs 'left-hand thumb'); the 'A. Guidelines' copy on p. 7 drops the comma after the DOB blank. Annexure-II lists signature, thumb and declaration under one heading but gives separate numbers for each. No 10th-certificate PDF at application stage."
+  },
+  {
+    "id": "rbi-grade-b",
+    "name": "RBI Grade B",
+    "exams_covered": [
+      "RBI Officers in Grade 'B' (DR) - General",
+      "RBI Officers in Grade 'B' (DR) - DEPR",
+      "RBI Officers in Grade 'B' (DR) - DSIM"
+    ],
+    "body": "Reserve Bank of India (recruitment through RBI Services Board)",
+    "cycle": "Advt. No. RBISB/DA/01/2026-27 dated April 29, 2026, Panel Year 2026 (applications till May 20, 2026)",
+    "source": {
+      "url": "https://guidely.in/blog/rbi-grade-b-photo-and-signature-size",
+      "title": "SECONDARY SOURCE (coaching blog): RBI Grade B Photo and Signature Size 2026; thumb and declaration figures from https://guidely.in/blog/rbi-grade-b-handwritten-declaration",
+      "published": null,
+      "page": null
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "low",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "from a secondary source; official Appendix-I not reachable",
+          "secondary source says '( 4.5cm × 3.5cm )'; recorded as 3.5 cm wide x 4.5 cm tall"
+        ],
+        "quote": "Dimensions 200 x 230 pixels (preferred). The size of file should be between 20kb to 50 kb."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "from a secondary source; official Appendix-I not reachable"
+        ],
+        "quote": "Dimensions 140 x 60 pixels (preferred) The size of the file should be between 10kb – 20kb for the signature."
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper",
+          "from a secondary source; official Appendix-I not reachable"
+        ],
+        "quote": "240 X 240 Pixels 200 DPI (Preferred for required quality) i.e. 3 cm x 3 cm (Width X Height) 20 KB - 50 KB"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration (the official notice calls it 'handwriting undertaking')",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "from a secondary source; official Appendix-I not reachable"
+        ],
+        "quote": "800 x 400 Pixels 200 DPI (Preferred for required quality) i.e. 10 cm x 5 cm (Width x Height) 50 kb – 100 kb"
+      }
+    ],
+    "declaration_text": "I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.",
+    "caveats": "LOW CONFIDENCE: the specs live in Appendix-I (https://rbidocs.rbi.org.in/rdocs/content/pdfs/DEPR29042026_A1.pdf), which sits behind a human-verification CAPTCHA (opportunities.rbi.org.in and rbidocs.rbi.org.in), so the numbers above come from a coaching blog. The official HTML notice (https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=4997, para 28) confirms only the document list: 'photograph, signature, left thumb impression and handwriting undertaking'. The numbers match RBI's own Assistant notice of 16 Feb 2026 and IBPS. Whether a live webcam photo is also captured is not confirmed. Conflicts in secondary sources: Guidely also gives the signature as '4.0 cm (width) x 2.0 cm (height)' (not recorded), and PW gives the declaration ending '...as and when required by the Reserve Bank of India' for the 2025 cycle. Ask someone to open Appendix-I in a browser before shipping this preset. The Panel Year 2026 process is far along (final result for the DEPR cadre already issued)."
+  },
+  {
+    "id": "rbi-assistant",
+    "name": "RBI Assistant",
+    "exams_covered": [
+      "RBI Assistant (Panel Year 2025)"
+    ],
+    "body": "Reserve Bank of India",
+    "cycle": "Recruitment for the Post of Assistant - Panel Year 2025, advertisement dated February 16, 2026 (applications Feb 16 to Mar 10, 2026 after corrigendum)",
+    "source": {
+      "url": "https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=4912",
+      "title": "Recruitment for the Post of Assistant – Panel Year 2025 in Reserve Bank of India, para 9.6 Guideline for Scanning the Documents",
+      "published": "2026-02-16",
+      "page": "HTML notice, para 9.6"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "source says '(4.5cm × 3.5cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall",
+          "scanner resolution minimum 200 dpi, true colour"
+        ],
+        "quote": "Photograph Image (4.5cm × 3.5cm) ... Dimensions 200 x 230 pixels (preferred) Size of file should be between 20kb–50 kb"
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured in the form via webcam or a phone via QR code; auto-uploaded",
+          "no coloured glasses, sunglasses, cap or mask; no shadow, blur or dark background"
+        ],
+        "quote": "In addition to the above photograph, candidates will also be required to capture and upload their live photograph either by using webcam or mobile phone."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "signature in CAPITAL LETTERS not accepted",
+          "used on the call letter; mismatch at the exam leads to disqualification"
+        ],
+        "quote": "Dimensions 140 x 60 pixels (preferred) Size of file should be between 10kb – 20kb for signature and 20kb - 50kb for left thumb impression."
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper"
+        ],
+        "quote": "File type: jpg/ jpeg Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e. 3 cm * 3 cm (Width * Height) File Size: 20 KB – 50 KB"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English only, in the candidate's own handwriting, black ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "visually impaired candidates who cannot write may get the text typed and put their left thumb impression below it"
+        ],
+        "quote": "File type: jpg/ jpeg Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e. 10 cm * 5 cm (Width * Height) File Size: 50 KB – 100 KB"
+      }
+    ],
+    "declaration_text": "I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.",
+    "caveats": "Text read from the official HTML notice on www.rbi.org.in (same notice as https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=4912, which shows a CAPTCHA to scripts). The signature bullet is muddled in the source: it lists '10kb – 20kb for signature and 20kb - 50kb for left thumb impression' and then 'not more than 20kb'; the thumb has its own 20-50 KB line, so signature = 10-20 KB. Corrigendum (Id=4930) only extended the last date to 10 Mar 2026. No newer Assistant notice was found."
+  },
+  {
+    "id": "lic-aao",
+    "name": "LIC AAO (Generalist / Specialist / AE)",
+    "exams_covered": [
+      "LIC Assistant Administrative Officer (Generalist) 32nd batch",
+      "LIC AAO (Specialist: CA, CS, Actuarial, Insurance Specialist, Legal) 32nd batch",
+      "LIC Assistant Engineer (Civil / Electrical) 32nd batch"
+    ],
+    "body": "Life Insurance Corporation of India",
+    "cycle": "Recruitment of AAO Generalists / Specialists / Assistant Engineers 2025, notifications dated 16/08/2025 (applications 16.08.2025 to 08.09.2025); corrigendum 05/09/2025 on fees only",
+    "source": {
+      "url": "https://licindia.in/documents/d/guest/aao-generalist-notification-2025-final",
+      "title": "Recruitment of Assistant Administrative Officers (AAO) Generalist-32nd Batch (English notification)",
+      "published": "2025-08-16",
+      "page": "pp. 9-12"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "light-coloured, preferably white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "recent passport style colour picture",
+          "if wearing glasses, eyes and ears must be clearly visible",
+          "caps, hats and dark glasses not acceptable; religious headwear allowed if it does not cover the face",
+          "photo/signature uploaded in the wrong place leads to rejection without fee refund",
+          "source says 'photograph (4.5cm × 3.5cm)' without labelling width/height; recorded as 3.5 cm wide x 4.5 cm tall"
+        ],
+        "quote": "photograph (4.5cm × 3.5cm) ... Dimensions 200 x 230 pixels (preferred) Size of file should be between 20kb–50 kb"
+      },
+      {
+        "id": "live_photo",
+        "label": "Live photograph (webcam / mobile capture)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "light coloured, preferably white, with adequate light",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "captured in the form via webcam or a phone via QR code; auto-uploaded"
+        ],
+        "quote": "In addition to the above photograph, candidates will also be required to capture and upload their live photograph either by using webcam or mobile phone."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 20,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions are preferred, not mandatory",
+          "sign on white paper with black ink pen",
+          "signature in CAPITAL LETTERS not accepted",
+          "signature section says '.jpg format'; general scanning section allows JPG or JPEG"
+        ],
+        "quote": "Signature image in .jpg format Dimensions 140 x 60 pixels (preferred) Size of file should be between 10kb-20kb Size of the scanned image should not be more than 20kb"
+      },
+      {
+        "id": "left_thumb",
+        "label": "Left thumb impression",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 20,
+        "max_kb": 50,
+        "width_px": 240,
+        "height_px": 240,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 3,
+        "height_cm": 3,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "left thumb in black or blue ink on white paper, not smudged",
+          "if no left thumb, the right thumb may be used"
+        ],
+        "quote": "File type: jpg / jpeg Dimensions: 240 x 240 pixels in 200 DPI (Preferred for required quality) i.e 3 cm * 3 cm (Width * Height) File Size: 20 KB – 50 KB"
+      },
+      {
+        "id": "declaration",
+        "label": "Hand-written declaration",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 50,
+        "max_kb": 100,
+        "width_px": 800,
+        "height_px": 400,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10,
+        "height_cm": 5,
+        "dpi": 200,
+        "background": "white paper",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "pixel dimensions and DPI are preferred, not mandatory",
+          "in English only, in the candidate's own handwriting, black OR BLUE ink on white paper",
+          "NOT in CAPITAL LETTERS",
+          "visually impaired candidates who cannot write must get the text typed and put their left thumb impression below it"
+        ],
+        "quote": "white paper with black or blue ink. ... Dimensions: 800 x 400 pixels in 200 DPI (Preferred for required quality) i.e 10 cm * 5 cm (Width * Height) File Size: 50 KB – 100 KB"
+      }
+    ],
+    "declaration_text": "I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.",
+    "caveats": "This is the latest LIC notification: as of 3 Dec 2026 the licindia.in careers page lists only 'Recruitment of AAO Generalists Specialists Assistant Engineers 2025', and no ADO notification is listed there. The Specialist/AE notification (https://licindia.in/documents/d/guest/aao-specialist-notification-2025-final) has identical numbers and text. Unlike IBPS/SBI/RBI, LIC allows blue ink as well as black for the declaration. LIC asks for no 10th-certificate PDF at application stage. A 2026/27 LIC AAO or ADO notification may change these."
+  },
+  {
+    "id": "pan-protean-esign",
+    "name": "PAN card online (Protean / NSDL), e-Sign scanned upload",
+    "exams_covered": [
+      "New PAN - Form No. 93 (Indian Citizen), formerly Form 49A",
+      "Changes or Correction in PAN data / Reprint (scanned e-Sign mode)"
+    ],
+    "body": "Protean eGov Technologies Ltd (formerly NSDL e-Governance), on behalf of the Income Tax Department",
+    "cycle": "Standing online-application specification for 'Submit scanned images through e-Sign' mode (no dated notification); portal shows Form No. 93/94/95/96 under Income-tax Rules, 2026",
+    "source": {
+      "url": "https://www.proteantech.in/articles/pan-card-documents-scanning-uploading-method/",
+      "title": "Protean article: Applying for PAN via Scanned Documents? Here is Your Document Checklist! ('Scanning Specifications You Can't Ignore')",
+      "published": null,
+      "page": null
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "medium",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 50,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 2.5,
+        "height_cm": 3.5,
+        "dpi": 200,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no pixel size is published",
+          "size conflict: the Protean article says '5 cm x 2.5 cm'; a Punjab & Sind Bank guide (June 2026) quoting the Protean upload screen says '3.5(H) x 2.5(W) cms', matching Protean's DSC instructions; recorded 2.5 W x 3.5 H",
+          "the bank guide's quoted screen text reads 'DPI lesser than 200 dpi' (ambiguous); the Protean article says 'Resolution: 200 DPI'",
+          "not needed in the e-KYC route (Aadhaar photo is used)"
+        ],
+        "quote": "Photograph: Format: JPEG Resolution: 200 DPI Size: Maximum 50 KB Dimensions: 5 cm x 2.5 cm"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 50,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 4.5,
+        "height_cm": 2,
+        "dpi": 200,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no pixel size is published",
+          "bank guide quoting the upload screen: '2(H) x 4.5(W) cms; Maximum file size: 50kB'"
+        ],
+        "quote": "Signature: Format: JPEG Resolution: 200 DPI Size: Maximum 50 KB Dimensions: 2 cm x 4.5 cm"
+      },
+      {
+        "id": "supporting_documents",
+        "label": "Proof of identity / address / date of birth",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "article says 'Maximum 300 KB per page'; the bank guide says the file 'should not exceed 300 kB'",
+          "more documents can be added with 'Add Documents'"
+        ],
+        "quote": "Supporting Documents (ID/Address/DOB Proofs): Format: PDF Size: Maximum 300 KB per page"
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "Protean's own online form instructions for the e-Sign scanned route could not be read without starting an application, so the numbers come from Protean's own article (official domain, but it has an obvious slip: photo '5 cm x 2.5 cm', and elsewhere says 'photo (max 20-50KB), signature (max 10-50KB)'). Cross-check: Punjab & Sind Bank's guide (PDF created 2 Jun 2026, https://www.punjabandsind.bank.in/document/PANCardOnlineV1.pdf, p. 5) quotes the Protean screen as 'Only .jpg extension file allowed; DPI lesser than 200 dpi; 3.5(H) x 2.5(W) cms; Maximum file size: 50kB' (photo) and '2(H) x 4.5(W) cms; Maximum file size: 50kB' (signature). BIG CHANGE: from 1 Apr 2026 (Income-tax Rules, 2026) Form 49A became Form No. 93, and the new paper Form 93 photo box says 'Recent colour photograph of the applicant (4.5 cm x 3.5 cm)'. The online upload spec has not visibly been updated to match. Treat cm values as provisional."
+  },
+  {
+    "id": "pan-protean-dsc",
+    "name": "PAN card online (Protean / NSDL), DSC scanned upload",
+    "exams_covered": [
+      "New PAN online application signed with a Class II/III Digital Signature Certificate (DSC)"
+    ],
+    "body": "Protean eGov Technologies Ltd (formerly NSDL e-Governance), on behalf of the Income Tax Department",
+    "cycle": "Standing guidelines for DSC based PAN applications (undated page; still titled for Form 49A)",
+    "source": {
+      "url": "https://tin.tin.proteantech.in/pan/form49Adsc.html",
+      "title": "Online Application for New PAN Card - Guidelines for DSC based PAN applications (also https://tin.tin.proteantech.in/pan/InstructionDSC.html)",
+      "published": null,
+      "page": null
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "medium",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 20,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 2.5,
+        "height_cm": 3.5,
+        "dpi": 200,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour scan",
+          "source says '3.5X2.5 cms.' without labelling; recorded as 2.5 cm wide x 3.5 cm tall (Protean screen text elsewhere: 3.5(H) x 2.5(W))"
+        ],
+        "quote": "1. Resolution (in DPI) 200 DPI 200 DPI 200 DPI 2. Type Color Color Black & White 3. File type JPEG JPEG PDF/A or JPEG 4. Size Max. 20 KB Max. 10 KB Max. 300KB/per page 5. Dimension 3.5X2.5 cms."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 10,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 4.5,
+        "height_cm": 2,
+        "dpi": 200,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour scan",
+          "source says '2X4.5 cms'; recorded as 4.5 cm wide x 2 cm tall"
+        ],
+        "quote": "Parameters Photograph Signature Supporting documents ... 4. Size Max. 20 KB Max. 10 KB Max. 300KB/per page 5. Dimension 3.5X2.5 cms. 2X4.5 cms"
+      },
+      {
+        "id": "supporting_documents",
+        "label": "Proof of identity / address / date of birth",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf",
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": 200,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "black & white scan",
+          "PDF must be PDF/A (or JPEG)",
+          "max 300 KB per page"
+        ],
+        "quote": "Supporting documents ... 200 DPI ... Black & White ... PDF/A or JPEG ... Max. 300KB/per page"
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "Official Protean page, but undated and still written for Form 49A; it predates the Form No. 93 switch of 1 Apr 2026. Limits are much tighter than the e-Sign route (20 KB photo, 10 KB signature vs 50 KB each)."
+  },
+  {
+    "id": "pan-utiitsl",
+    "name": "PAN card online (UTIITSL), e-Sign / DSC upload",
+    "exams_covered": [
+      "New PAN - Form No. 93 / 94 via UTIITSL, Digital mode (eSign or DSC)"
+    ],
+    "body": "UTI Infrastructure Technology And Services Ltd (UTIITSL), on behalf of the Income Tax Department",
+    "cycle": "Standing online-application validation (no dated notification)",
+    "source": {
+      "url": "https://www.pan.utiitsl.com/PANform/resources/js/validation.js",
+      "title": "UTIITSL online PAN form validation script (functions checkDocImg, checkDocSign, checkDocPDF), loaded by https://www.pan.utiitsl.com//PANform/forms/pan.html/prePANForm",
+      "published": null,
+      "page": null
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "low",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "min_kb": null,
+        "max_kb": 30,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "the script rejects files when size/1024 > 30, so the limit is 30 KiB (30,720 bytes)",
+          "pixel size, DPI and cm not published on any UTIITSL page that could be read"
+        ],
+        "quote": "if (iSize > 30) { showPoup(\"Photo size must be less than 30KB. \");"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png"
+        ],
+        "min_kb": null,
+        "max_kb": 60,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "the script rejects files when size/1024 > 60, so the limit is 60 KiB",
+          "pixel size, DPI and cm not published on any UTIITSL page that could be read"
+        ],
+        "quote": "if (iSize > 60) { showPoup(\"Signature size must be less than 60KB. \");"
+      },
+      {
+        "id": "supporting_documents",
+        "label": "Supporting documents (proof of identity / address / date of birth)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": 5120,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "PDF only; the script rejects files over 5 MB (1024 * 5 KiB)"
+        ],
+        "quote": "showPoup(\"Kindly upload pdf file only. \"); ... if (iSize > (1024 * 5)) { showPoup(\"Document size must be less than 5Mb.\");"
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "LOW CONFIDENCE: UTIITSL publishes no upload spec on its reachable pages; the limits above are read from the official site's client-side validation code, and could not be confirmed on the upload screen without starting an application. UTIITSL's own eSign/DSC info dialogs say only 'supporting documents in PDF format and Picture, Signature files in JPEG/JPG format as per required specification (crop facility can be used)'. Widely repeated third-party claims (photo 213 x 213 px at 300 dpi, signature 400 x 200 px at 600 dpi) could not be verified on any UTIITSL source and are NOT recorded. UTIITSL's blank Form No. 93 (paper) photo box says '4.5 cm x 3.5 cm'."
+  }
+]

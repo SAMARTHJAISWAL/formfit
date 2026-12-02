@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "jee-main",
+    "name": "JEE Main",
+    "exams_covered": [
+      "JEE (Main) 2027 Session 1 (January 2027)",
+      "JEE (Main) 2027 Session 2 (April 2027)",
+      "Paper 1 (B.E./B.Tech.), Paper 2A (B.Arch.), Paper 2B (B.Planning)"
+    ],
+    "body": "National Testing Agency (NTA), Department of Higher Education, Ministry of Education, Government of India",
+    "cycle": "JEE (Main) 2027 Information Bulletin, released with the NTA public notice dated 24.10.2026 (Session 1 applications 24 Oct - 22 Nov 2026)",
+    "source": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+      "title": "Information Bulletin - Joint Entrance Examination (Main) - 2027 (linked as 'Information Bulletin' on jeemain.nta.nic.in)",
+      "published": "2026-10-24",
+      "page": "printed pp. 8-9 (PDF pp. 9-10)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph (passport size)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour photograph",
+          "80% face coverage, ears visible, no mask",
+          "recent",
+          "a live photograph is also captured by webcam/QR code during the form (white background, proper lighting, 80% face visibility); that is not a file upload",
+          "must be the candidate's own photo; no correction after the correction window"
+        ],
+        "quote": "recent Scanned passport size photograph which should be in colour with 80% face (including ears, without a mask) against white background. Size of the photograph should be between 10 kB to 200 kB and in JPG/JPEG format"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 100,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "clearly legible"
+        ],
+        "quote": "Signature file should be JPG/JPEG format (clearly legible) between 10 kB to 100 kB."
+      },
+      {
+        "id": "class10_certificate",
+        "label": "Class 10 or equivalent certificate / marksheet",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "clearly legible",
+          "name and date of birth in the form must match the Class 10 certificate/marksheet (advisory dated 28.10.2026)"
+        ],
+        "quote": "Scanned copy of Class 10 or Equivalent Certificate/ Marks-sheet should be a pdf between 50 kB to 300 kB (clearly legible)."
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "Disability / UDID certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for PwD/PwBD candidates",
+          "UDID details are verified against the DePwD UDID portal"
+        ],
+        "quote": "Scanned copy of Disability/UDID certificate should be a pdf between 50 kB to 300 kB (clearly legible)."
+      },
+      {
+        "id": "writing_limitation_certificate",
+        "label": "Certificate regarding physical limitation to write (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of certificate regarding physical limitation in an examinee to write should be a pdf between 50 kB to 300 kB (clearly legible)."
+      },
+      {
+        "id": "foreign_passport",
+        "label": "Non-Indian passport (foreign nationals incl. OCI)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for foreign nationals including OCI"
+        ],
+        "quote": "Scanned copy of Non-Indian passport should be a pdf between 50 kB to 300 kB (clearly legible)."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "No pixel or cm dimensions are given for photo or signature, only kB ranges. No category (OBC/EWS/SC/ST) certificate upload is listed in the bulletin. Session 1 registration closed 22 Nov 2026 (late fee to 26 Nov; correction window 27-29 Nov 2026); a separate notification will open Session 2 applications. A 30.10.2026 notice allowed fresh forms, with photo/signature/documents to be uploaded again."
+  },
+  {
+    "id": "neet-ug",
+    "name": "NEET UG",
+    "exams_covered": [
+      "NEET (UG) 2026 (MBBS, BDS, BAMS/BUMS/BSMS/BHMS, BVSc & AH, MNS B.Sc. Nursing)"
+    ],
+    "body": "National Testing Agency (NTA), Department of Higher Education, Ministry of Education, Government of India",
+    "cycle": "NEET (UG) 2026 Information Bulletin (applications 08 Feb - 08 Mar 2026); the NEET (UG) 2027 bulletin was not yet released on 3 Dec 2026",
+    "source": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+      "title": "Information Bulletin for NEET(UG)-2026 (linked on neet.nta.nic.in)",
+      "published": "2026-02-08",
+      "page": "printed pp. 14-17 and 19 (PDF pp. 19-22, 24); upload-page replica printed p. 106 (PDF p. 111); postcard photo in exam-day instructions"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "medium",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Passport size photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "80% of the image area must be the face, ears visible, no mask",
+          "taken on or after 01 January 2026 (bulletin says 'taken after 01 January 2026' on p.14 and 'taken on/after 01 January 2026' on p.19)",
+          "upload spec allows colour or black & white, but candidates must keep colour prints with white background",
+          "spectacles only if used regularly",
+          "no Polaroid or computer-generated photos; fabricated/hand-made photos lead to rejection",
+          "the same photo is pasted on the attendance sheet at the centre and used at counselling/admission; keep 6-8 passport size prints",
+          "a live photograph is also captured by webcam/QR code (light-coloured background, 80% face visibility); not a file upload"
+        ],
+        "quote": "with 80% face (without mask) visible including ears against white background. 80% area of the image should be candidate’s face. Photograph should be in JPG/JPEG format (clearly legible) between 10 kb to 200 kb."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 100,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Signature file should be in JPG/JPEG format between 10 kb to 100 kb"
+      },
+      {
+        "id": "fingers_and_thumbs",
+        "label": "Left and right hand fingers and thumb impressions (one image)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "a single upload slot for both hands (replica of the upload page, printed p.106, shows one row 'Left and Right hands Fingers and Thumb impressions', JPG/JPEG, min 10 KB, max 200 KB)",
+          "CONFLICT: printed p.17 of the same bulletin says 'File size must be between 50 kb to 300 kb' for these impressions",
+          "unclear impressions lead to rejection"
+        ],
+        "quote": "Left and Right Hands Fingers and Thumb impressions in JPG/JPEG format between 10 kb to 200 kb"
+      },
+      {
+        "id": "category_certificate",
+        "label": "Social category certificate / applied-for application (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only for EWS/SC/ST/OBC-NCL candidates",
+          "verified again at counselling"
+        ],
+        "quote": "Scanned copy of Category Certificate (if applicable) should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "class10_certificate",
+        "label": "Class X or equivalent passing certificate",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of Class- X or Equivalent Certificate should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "class10_marksheet",
+        "label": "Class X or equivalent marksheet",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of Class-X or Equivalent Marks-sheet should be in pdf format between 50 kb to 300 kb"
+      },
+      {
+        "id": "cgpa_conversion_certificate",
+        "label": "CGPA conversion / equivalence certificate (if Class X marks are in CGPA)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "If Class -X or Equivalent Marks are in CGPA, then scanned copy of Conversion / Equivalent Certificate should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "identity_proof",
+        "label": "Identity proof (only if not verifying through Aadhaar or DigiLocker)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "CONFLICT: item xv of the same list says 'The size of the scanned Identity Proof should be between 50 kb to 300 kb'; the replica upload page shows JPG/JPEG, 10-200 KB",
+          "candidates whose live photo does not match Aadhaar, or who verify by other means, must also upload an attested certificate with photo per Annexure-VI"
+        ],
+        "quote": "Scanned copy of Identity Proof (for those candidates who will verify their identities through methods other than Aadhaar or DigiLocker) should be in format JPG/JPEG between 10 kb to 200 kb."
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "PwD / PwBD / UDID certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "UDID details verified against the DePwD UDID portal"
+        ],
+        "quote": "Scanned copy of PwD/PwBD/UDID certificate (if applicable) should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "address_proof",
+        "label": "Address proof (present and permanent, as one PDF)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "replica upload page: present and permanent address proof uploaded as one PDF"
+        ],
+        "quote": "Scanned copy of Address Proof (Present and Permanent) should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "nationality_proof",
+        "label": "NRI / OCI / foreigner certificate or documentary proof",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of NRI / OCI/ Foreigner Certificate/ Documentary Proof (for candidates with nationality other than Indian) should be in pdf format between 50 kb to 300 kb."
+      },
+      {
+        "id": "scribe_signature",
+        "label": "Scribe's signature (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": null,
+        "min_kb": 10,
+        "max_kb": 100,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "file format not stated"
+        ],
+        "quote": "The size of the scanned signature of scribe should be between 10 kb to 100 kb (clearly legible), wherever applicable,"
+      },
+      {
+        "id": "scribe_qualification_certificate",
+        "label": "Scribe's qualification certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": null,
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "file format not stated"
+        ],
+        "quote": "The size of the scanned qualification certificate of scribe should be between 50 kb to 300 kb (clearly legible), wherever applicable,"
+      },
+      {
+        "id": "own_scribe_undertaking",
+        "label": "Undertaking for using own scribe (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": null,
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "file format not stated"
+        ],
+        "quote": "The size of the scanned undertaking for using your own scribe should be between 50 kb to 300 kb (clearly legible), wherever applicable."
+      },
+      {
+        "id": "writing_limitation_certificate",
+        "label": "Certificate of physical limitation to write (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": null,
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "file format not stated"
+        ],
+        "quote": "The size of the scanned Certificate of Physical limitation to write, wherever applicable should be between 50 kb to 300 kb (clearly legible)."
+      },
+      {
+        "id": "postcard_photo",
+        "label": "Postcard size photograph (printed, not uploaded)",
+        "required": true,
+        "upload": false,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 10.16,
+        "height_cm": 15.24,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "source gives 4 inch x 6 inch; converted to 10.16 cm x 15.24 cm",
+          "colour print pasted on the proforma at the exam centre; NOT part of the 2026 online upload table",
+          "keep 4-6 postcard size colour prints with white background"
+        ],
+        "quote": "One Post Card Size (4”X6”) color photograph with white background should be pasted on the Proforma downloaded with the Admit Card."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "2026 cycle: NTA had not published the NEET (UG) 2027 bulletin by 3 Dec 2026 (it normally comes out around February). The bulletin contradicts itself on the fingers/thumb impressions (10-200 kb in the spec list and replica vs 50-300 kb two pages later) and on identity proof (JPG 10-200 kb vs 50-300 kb); the replica upload table sides with 10-200 KB for both. No pixel or cm dimensions for any upload. The 2026 upload table has no postcard-size photo upload (some coaching sites still list one from earlier cycles); the 4x6 inch photo is only a physical print pasted at the centre. The PDF on the site was last modified 2026-02-23 (metadata), so it may be a revised copy of the 08 Feb release."
+  },
+  {
+    "id": "cuet-ug",
+    "name": "CUET UG",
+    "exams_covered": [
+      "CUET (UG) 2026"
+    ],
+    "body": "National Testing Agency (NTA), Department of Higher Education, Ministry of Education, Government of India",
+    "cycle": "CUET (UG) 2026 Information Bulletin (applications 03-30 Jan 2026); the CUET (UG) 2027 bulletin was not yet released on 3 Dec 2026",
+    "source": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
+      "title": "CUET(UG) 2026 - Information Bulletin (linked on cuet.nta.nic.in)",
+      "published": "2026-01-03",
+      "page": "printed p. 9 (PDF p. 10)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph (passport size)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour photograph",
+          "80% face coverage, ears visible, no mask",
+          "recent",
+          "a live photograph is also captured by webcam/QR code (light-coloured background, 80% face visibility); not a file upload",
+          "one additional copy of the same photo is pasted at the exam centre"
+        ],
+        "quote": "recent Scanned passport size photograph which should be in colour with 80% face (including ears, without a mask) against white background. ii) Size of the photograph should be between 10 kb to 200 kb and in JPG/JPEG format"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 50,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "clearly legible"
+        ],
+        "quote": "Signature file should be JPG/JPEG format (clearly legible) between 10 kb to 50 kb."
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "Disability / UDID certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of Disability/UDID certificate should be a pdf between 50 kb to 300 kb (clearly legible)."
+      },
+      {
+        "id": "identity_proof",
+        "label": "Identity proof (only if not verifying through Aadhaar or DigiLocker)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of Identity Proof (for those candidates who will verify their identities through methods other than Aadhaar or DigiLocker) should be in format JPG/JPEG between 10 kb to 200 kb (clearly legible)."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "2026 cycle; the 2027 bulletin is expected around January 2027 and may change these limits. Signature max is 50 kB here, versus 100 kB for JEE Main/NEET. No pixel or cm dimensions given. No category certificate upload is listed."
+  },
+  {
+    "id": "cuet-pg",
+    "name": "CUET PG",
+    "exams_covered": [
+      "CUET (PG) 2026"
+    ],
+    "body": "National Testing Agency (NTA), Department of Higher Education, Ministry of Education, Government of India",
+    "cycle": "CUET (PG) 2026 Information Bulletin (applications 14 Dec 2025 - 14 Jan 2026; exam March 2026); the CUET (PG) 2027 bulletin was not yet released on 3 Dec 2026",
+    "source": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/202512161583029269.pdf",
+      "title": "Information Bulletin (CUET-PG) 2026 (linked from exams.nta.nic.in/cuet-pg/ -> Detailed Advertisement)",
+      "published": "2025-12-16",
+      "page": "printed 'Page 5 of 70' to 'Page 6 of 70' (PDF pp. 6-7)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour or black and white allowed",
+          "80% face coverage, ears visible, no mask",
+          "recent",
+          "JPG/JPEG: 'The scanned photograph and signature should be in JPG/JPEG format (clearly legible).'",
+          "blurred or unidentifiable photo leads to rejection with no correction allowed",
+          "a live photograph is also captured by webcam/QR code (light-coloured background, 80% face visibility; FAQ no. 21); not a file upload"
+        ],
+        "quote": "The recent photograph should be either in colour or black and white with 80% face (without mask) visible including ears, against a white background. [...] The size of the scanned photograph should be between 10 kb and 200 kb"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 50,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "JPG/JPEG per the same section",
+          "blurred or not visible signature leads to rejection with no correction allowed"
+        ],
+        "quote": "The size of the scanned signature should be between 10 kb and 50 kb (clearly legible)"
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "Disability / UDID certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "Scanned copy of Disability/UDID certificate should be a pdf between 50 kb and 300 kb (clearly legible)."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "2026 cycle; the 2027 bulletin was not yet on exams.nta.nic.in/cuet-pg/ on 3 Dec 2026 (the 2026 one came out mid-December 2025, so a 2027 release is likely soon). Published date is from the PDF's metadata and upload path. The official CUET (PG) 2026 FAQ (no. 23) says the category certificate is NOT uploaded: candidates enter certificate number, date of issue and issuing authority instead. Coaching sites quoting 200x230 px or a 4-30 kB signature are not supported by the bulletin."
+  },
+  {
+    "id": "ugc-net",
+    "name": "UGC NET",
+    "exams_covered": [
+      "UGC-NET December 2026 (JRF, Assistant Professor, PhD admission)"
+    ],
+    "body": "National Testing Agency (NTA), Department of Higher Education, Ministry of Education, Government of India, for the University Grants Commission (UGC)",
+    "cycle": "Updated Information Bulletin of UGC-NET December 2026 as on 16.10.2026 (Annexure-B of the corrigendum notice dated 16 October 2026; original bulletin 08.10.2026)",
+    "source": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf",
+      "title": "Updated Information Bulletin of UGC-NET December 2026 as on 16.10.2026 (ugcnet.nta.nic.in/information-bulletin/)",
+      "published": "2026-10-16",
+      "page": "printed p. 5 (PDF p. 6); upload-page replica printed p. 94 (PDF p. 95)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 200,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "colour or black & white allowed",
+          "80% face coverage, ears visible, no mask",
+          "recent",
+          "format JPG/JPEG per the replica upload page (printed p. 94: 'Document Format: JPG/JPEG Min Size (KB): 10 Max Size (KB): 200')",
+          "a live photograph is also captured by webcam/QR code (light-coloured background, 80% face visibility); not a file upload"
+        ],
+        "quote": "(i) a recent photograph (file size 10kb-200kb) either in colour or black & white with 80% face (without mask) visible including ears against white background;"
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 10,
+        "max_kb": 50,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "format JPG/JPEG per the replica upload page (printed p. 94: min 10 KB, max 50 KB)"
+        ],
+        "quote": "(ii) candidate’s signature (file size: 10kb-50kb);"
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "Disability / UDID certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": 50,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [],
+        "quote": "(iii) Scanned copy of Disability/UDID certificate should be a pdf between (50 kb to 300 kb) (clearly legible)."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "December 2026 cycle; the application window (opened 08 Oct 2026, later extended) has closed and the subject-wise exam schedule is out. The 16 Oct 2026 corrigendum says the updated bulletin prevails over the 08.10.2026 one. The running text gives sizes but not the format; JPG/JPEG comes from the replica of the upload page. No pixel or cm dimensions given. No category certificate upload listed."
+  },
+  {
+    "id": "gate",
+    "name": "GATE",
+    "exams_covered": [
+      "GATE 2027"
+    ],
+    "body": "Indian Institute of Technology Madras (organising institute for GATE 2027)",
+    "cycle": "GATE 2027 Information Brochure, revised version dated 17th October 2026 (exam 6-21 Feb 2027)",
+    "source": {
+      "url": "https://gate2027ib.iitm.ac.in/GATE2027-IB.pdf",
+      "title": "GATE 2027 Information Brochure (revised 17 October 2026), linked from gate2027.iitm.ac.in/download; also https://gate2027.iitm.ac.in/photograph_and_signature",
+      "published": "2026-10-17",
+      "page": "printed p. 18, section 6.7 (PDF p. 22); documents list printed p. 15 (PDF p. 19)"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Photograph (passport size)",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 5,
+        "max_kb": 600,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": 200,
+        "max_width_px": 530,
+        "min_height_px": 260,
+        "max_height_px": 690,
+        "width_cm": 3.5,
+        "height_cm": 4.5,
+        "dpi": null,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "min 5 kB comes from the official web page gate2027.iitm.ac.in/photograph_and_signature: 'The file size must be minimum of 5 kB and a maximum of 600 kB.' (brochure states only the maximum)",
+          "aspect ratio (width/height) between 0.66 and 0.89",
+          "passport size 3.5 cm width x 4.5 cm height, good-quality colour photo",
+          "after cropping, face must cover 60-70% of the image (brochure's first bullet also says '30-35% of the photograph'; the web page says 60-70% in both places)",
+          "frontal view looking into the camera; forehead, eyes, nose and chin visible; face in grids A2, A3, B2, B3, C2, C3 of the sample grid",
+          "plain white background, no other objects or persons",
+          "no caps, hats, sunglasses or coloured glasses; normal spectacles allowed but no glare (remove if glare unavoidable)",
+          "head covering only for religious reasons, with chin-to-forehead and both face edges visible",
+          "no shadow or cloth covering the face; no mask",
+          "latest photo not older than 3 months (brochure p. 15)",
+          "same photo appears on admit card and score card; non-compliant photo can lead to rejection without fee refund",
+          "a live photo is also captured at registration (webcam or 5 MP phone camera)"
+        ],
+        "quote": "The maximum pixel resolution is 530 × 690 pixels and the minimum resolution is 200 × 260 pixels. The maximum file size that can be uploaded is 600 kB."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": 3,
+        "max_kb": 300,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": 250,
+        "max_width_px": 580,
+        "min_height_px": 80,
+        "max_height_px": 180,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "min 3 kB comes from the official web page: 'The file size must be a minimum of 3 kB and maximum of 300 kB.' (brochure states only the maximum)",
+          "aspect ratio height:width = 1:R with R between 2.75 and 3.75",
+          "signature must cover 70-80% of the cropped image",
+          "black or dark blue ink only",
+          "signed by the applicant only; no digital signature, no initials, not all capitals",
+          "no dark background, no extra write-up, must be horizontal and inside the box",
+          "mismatch with signature at the exam can lead to disqualification"
+        ],
+        "quote": "The maximum file size that can be uploaded is 300 kB. The maximum pixel resolution is 580 × 180 pixels and the minimum resolution is 250 × 80 pixels."
+      },
+      {
+        "id": "category_certificate",
+        "label": "Category (SC/ST) certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "only SC/ST upload a certificate; OBC-NCL and EWS candidates upload none",
+          "web page: upload to DigiLocker in a folder named 'GATE2027' as CATEGORY.pdf",
+          "no size limit stated"
+        ],
+        "quote": "Scanned copy of the Category (SC/ST) certificate, if applicable, in PDF format"
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "UDID (preferred) / PwD certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "web page: upload to DigiLocker folder 'GATE2027' named UDID_CERT.pdf or PWD_CERT.pdf",
+          "Appendix-B1/B2 or dyslexia certificate (whichever applies) must be merged with the PwD certificate into one PDF",
+          "no size limit stated"
+        ],
+        "quote": "Scanned copy of UDID (preferred)/PwD Certificate, if applicable, in PDF format"
+      },
+      {
+        "id": "dyslexia_certificate",
+        "label": "Dyslexic certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no size limit stated"
+        ],
+        "quote": "Scanned copy of Dyslexic Certificate, if applicable, in PDF format"
+      },
+      {
+        "id": "photo_id",
+        "label": "Valid photo ID",
+        "required": true,
+        "upload": true,
+        "formats": null,
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "for Indian nationals the verified ID is fetched from DigiLocker (registration through DigiLocker is mandatory)",
+          "format and size not stated"
+        ],
+        "quote": "Scanned copy of valid photo Identity Document (ID) (the same ID, in original, MUST be produced while appearing for GATE 2027)"
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "GATE 2027 registration closed (special window ended 16 Oct 2026, 10:29 AM). Minimum file sizes (5 kB photo, 3 kB signature) appear only on the official web page, not in the brochure. The brochure's photo section says face covers '30-35% of the photograph' in one bullet and '60-70% of the image' after cropping in another; the web page says 60-70% in both. Pixel rules are min/max ranges, not exact sizes; both pixel and aspect-ratio rules must be met."
+  },
+  {
+    "id": "cat",
+    "name": "CAT",
+    "exams_covered": [
+      "CAT 2026 (exam held 29 November 2026)"
+    ],
+    "body": "Indian Institutes of Management (IIMs)",
+    "cycle": "CAT 2026 Registration Guide (with CAT 2026 Information Bulletin dated 26-07-2026, V2)",
+    "source": {
+      "url": "https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Registration_Guide.pdf",
+      "title": "CAT 2026 Registration Guide (linked from iimcat.ac.in)",
+      "published": "2026-07-29",
+      "page": "p. 10 of 22, section 1.3 Documents Upload"
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "high",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Passport size photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 80,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": 1200,
+        "min_height_px": null,
+        "max_height_px": 1200,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": 150,
+        "background": "white",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "'within the dimensions of 1200 pixels x 1200 pixels' read as an upper bound (max), not an exact size",
+          "dpi is a minimum: 'The image should be clear with a minimum resolution of 150px/inch.'",
+          "photo not more than 6 months old",
+          "printed copies of the same photo must be affixed on the admit card on test day"
+        ],
+        "quote": "Upload the scanned image of your passport size photo within the dimensions of 1200 pixels x 1200 pixels. [...] The documents file format should be a .jpg or .jpeg and the file size should not be more than 80KB each."
+      },
+      {
+        "id": "signature",
+        "label": "Signature",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg"
+        ],
+        "min_kb": null,
+        "max_kb": 80,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": 8.0,
+        "height_cm": 3.5,
+        "dpi": 150,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "source gives 80 mm x 35 mm (converted to 8.0 cm x 3.5 cm); 'within' read as an upper bound",
+          "minimum resolution 150 px/inch applies to both images"
+        ],
+        "quote": "Also, upload the scanned image of your signature within the dimensions of 80mm X 35mm. The documents file format should be a .jpg or .jpeg and the file size should not be more than 80KB each."
+      },
+      {
+        "id": "category_certificate",
+        "label": "EWS / NC-OBC / SC / ST certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no size limit stated",
+          "NC-OBC certificate must be issued on or after April 1, 2026; EWS certificate valid for 2026-27 (FY 2025-26 income) per the Information Bulletin",
+          "if a fresh NC-OBC/EWS certificate is pending: upload the undertaking, the older certificate and proof of application instead"
+        ],
+        "quote": "Valid EWS/NC-OBC/SC/ST Certificate: Scan as PDF document to upload here."
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "PwBD certificate (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no size limit stated",
+          "issued by the appropriate notified authority"
+        ],
+        "quote": "Valid PwBD Certificate: Scan as PDF document to upload here."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "CAT 2026 is over (registration opened 3 Aug 2026 and has closed; exam held 29 Nov 2026); the next cycle (CAT 2027) will not open until around August 2027. Specs come from the official Registration Guide; the 6-page Information Bulletin has no image specs. 'Within 1200 x 1200 px' and 'within 80mm X 35mm' are ambiguous (could be read as exact target sizes); no minimum file size is stated. Text in the PDF uses ligature glyphs; quotes were normalised to plain letters."
+  },
+  {
+    "id": "clat",
+    "name": "CLAT",
+    "exams_covered": [
+      "CLAT 2027 UG (five-year integrated LL.B.)",
+      "CLAT 2027 PG (LL.M.)"
+    ],
+    "body": "Consortium of National Law Universities",
+    "cycle": "CLAT 2027 (exam 6 December 2026); UG/PG instructions on consortiumofnlus.ac.in plus the portal's own upload/crop code",
+    "source": {
+      "url": "https://consortiumofnlus.ac.in/clat-2027/ug-instructions.html",
+      "title": "CLAT 2027 UG Instructions (Documents to be uploaded with the Online Application); pixel sizes from https://consortiumofnlus.ac.in/scripts/components/sn-clat-app/sn-clat-app.js",
+      "published": null,
+      "page": null
+    },
+    "checked_on": "2026-12-03",
+    "confidence": "medium",
+    "documents": [
+      {
+        "id": "photo",
+        "label": "Front-facing passport size photograph",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png",
+          "gif",
+          "ico"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": 200,
+        "height_px": 230,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": "plain",
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "instructions page: 'Front facing passport size recent photograph with plain background'",
+          "pixel size is not written in any notice: the official portal crops whatever image is chosen in the browser and re-encodes it to 200 x 230 px (crop viewport 200 x 220)",
+          "portal accepts files ending .gif, .png, .jpg, .jpeg or .ico before cropping",
+          "no file-size (kB) limit found in the instructions or the portal code",
+          "need not be attested"
+        ],
+        "quote": "clat_app.photoCrop.croppie('result', { type: 'blob', size: { width: 200, height: 230, }, quality:1 })"
+      },
+      {
+        "id": "signature",
+        "label": "Signature of the candidate",
+        "required": true,
+        "upload": true,
+        "formats": [
+          "jpg",
+          "jpeg",
+          "png",
+          "gif",
+          "ico"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": 140,
+        "height_px": 60,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "instructions page lists only 'Signature of the candidate'",
+          "portal crops and re-encodes to 140 x 60 px (crop viewport 140 x 60)",
+          "no file-size (kB) limit found",
+          "need not be attested"
+        ],
+        "quote": "clat_app.signatureCrop.croppie('result', { type: 'blob', size: { width: 140, height: 60, }, quality:1 })"
+      },
+      {
+        "id": "category_certificate",
+        "label": "Category certificate (SC/ST/OBC, if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "'Category certificate if you are applying under SC/ST/OBC'",
+          "no size limit stated; portal checks only the .pdf extension",
+          "originals are submitted to the allotted NLU at admission"
+        ],
+        "quote": "All documents/certificates should be uploaded in pdf format only."
+      },
+      {
+        "id": "pwd_certificate",
+        "label": "PwD certificate from competent authority (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no size limit stated"
+        ],
+        "quote": "All documents/certificates should be uploaded in pdf format only."
+      },
+      {
+        "id": "bpl_certificate",
+        "label": "BPL certificate from competent authority (if applicable)",
+        "required": false,
+        "upload": true,
+        "formats": [
+          "pdf"
+        ],
+        "min_kb": null,
+        "max_kb": null,
+        "width_px": null,
+        "height_px": null,
+        "min_width_px": null,
+        "max_width_px": null,
+        "min_height_px": null,
+        "max_height_px": null,
+        "width_cm": null,
+        "height_cm": null,
+        "dpi": null,
+        "background": null,
+        "name_and_date_on_photo": false,
+        "other_rules": [
+          "no size limit stated"
+        ],
+        "quote": "All documents/certificates should be uploaded in pdf format only."
+      }
+    ],
+    "declaration_text": null,
+    "caveats": "The Consortium publishes no kB or pixel limits for CLAT 2027; the 200x230 photo and 140x60 signature sizes come from the official portal's JavaScript, which crops and resizes in the browser, so the candidate does not need to pre-size images. The '20-50 KB photo / 10-20 KB signature' figures on coaching sites could not be confirmed from any official page or the portal code (the server could still enforce a limit we cannot see). Applications are closed (closure notice 7 Nov 2026) and the exam is on 6 Dec 2026."
+  }
+]
