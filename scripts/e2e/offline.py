@@ -6,15 +6,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, ".mjs": "text/javascript", ".js": "text/javascript", ".webmanifest": "application/manifest+json"}
-srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Q, directory=SITE))
-threading.Thread(target=srv.serve_forever, daemon=True).start()
-port = srv.server_port
-origin = f"http://formfit.test:{port}"
+# Pass a built _site/ folder (served as http://formfit.test on a throwaway port) or a live https URL.
+if SITE.startswith("http"):
+    srv = None
+    origin = SITE.rstrip("/")
+    ARGS = []
+else:
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Q, directory=SITE))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    origin = f"http://formfit.test:{srv.server_port}"
+    ARGS = ["--host-resolver-rules=MAP formfit.test 127.0.0.1", f"--unsafely-treat-insecure-origin-as-secure={origin}"]
 with sync_playwright() as p:
-    b = p.chromium.launch(channel="chrome", headless=True, args=[
-        f"--host-resolver-rules=MAP formfit.test 127.0.0.1",
-        f"--unsafely-treat-insecure-origin-as-secure={origin}",
-    ])
+    b = p.chromium.launch(channel="chrome", headless=True, args=ARGS)
     ctx = b.new_context(color_scheme="dark", viewport={"width": 1100, "height": 900})
     page = ctx.new_page()
     errs = []
@@ -40,4 +43,5 @@ with sync_playwright() as p:
     print("controller:", page.evaluate("Boolean(navigator.serviceWorker.controller)"))
     print("errors:", errs)
     b.close()
-srv.shutdown()
+if srv:
+    srv.shutdown()

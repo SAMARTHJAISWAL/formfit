@@ -13,9 +13,14 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, ".mjs": "text/javascript", ".js": "text/javascript", ".wasm": "application/wasm", ".webmanifest": "application/manifest+json"}
 
-srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=SITE))
-threading.Thread(target=srv.serve_forever, daemon=True).start()
-BASE = f"http://127.0.0.1:{srv.server_port}/"
+# Pass a built _site/ folder (served on a throwaway port) or a live URL.
+if SITE.startswith("http"):
+    srv = None
+    BASE = SITE.rstrip("/") + "/"
+else:
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet, directory=SITE))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    BASE = f"http://127.0.0.1:{srv.server_port}/"
 
 report = {"console": [], "errors": [], "foreign_requests": [], "cases": []}
 
@@ -199,5 +204,6 @@ with sync_playwright() as p:
     report["mobile_overflow"] = mp.evaluate("document.documentElement.scrollWidth > window.innerWidth")
     b.close()
 
-srv.shutdown()
+if srv:
+    srv.shutdown()
 print(json.dumps(report, indent=1))
