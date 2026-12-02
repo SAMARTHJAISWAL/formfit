@@ -100,20 +100,46 @@ const haystack = (e) => [e.name, e.short, e.body, ...(e.exams_covered || []), ..
 const GROUP_ICON = { central: "government", banking: "bank", entrance: "entrance", documents: "documents" };
 const KIND_NAME = { photo: "photo", signature: "signature", thumb: "thumb or finger impressions", declaration: "handwritten declaration", document: "documents" };
 
-// One exam tile: name, cycle, and an icon for each kind of upload it needs.
+const GROUP_TAG = { central: "Govt job", banking: "Bank exam", entrance: "Entrance", documents: "Document" };
+// Cover colours in a fixed order, so each exam keeps its colour as the list is filtered.
+const COLORS = ["teal", "maroon", "navy", "amber", "purple", "forest", "crimson", "slate"];
+const colorOf = (exam) => `c-${COLORS[Math.max(0, EXAMS.indexOf(exam)) % COLORS.length]}`;
+
+const kbText = (d) => (d.min_kb && d.max_kb ? `${d.min_kb}–${d.max_kb}` : d.max_kb ? `≤${d.max_kb}` : d.min_kb ? `≥${d.min_kb}` : null);
+
+// The cover's bottom bar: photo and signature limits, the two uploads everyone needs.
+// Kept short so it fits a phone-width tile: "Photo 20–50 · Sign 10–20 KB".
+function specBar(e) {
+  const photo = e.documents.find((d) => kindOf(d) === "photo");
+  const sign = e.documents.find((d) => kindOf(d) === "signature");
+  const pk = photo?.upload ? kbText(photo) : null;
+  const sk = sign ? kbText(sign) : null;
+  if (!pk && !sk && photo?.width_px && sign?.width_px) {
+    return ["Photo ", el("b", {}, `${photo.width_px}×${photo.height_px}`), " · Sign ", el("b", {}, `${sign.width_px}×${sign.height_px}`), " px"];
+  }
+  const parts = [];
+  if (photo) parts.push(photo.upload ? (pk ? ["Photo ", el("b", {}, pk)] : null) : ["Photo ", el("b", {}, "live")]);
+  if (sk) parts.push(["Sign ", el("b", {}, sk)]);
+  const kept = parts.filter(Boolean);
+  if (kept.length && (pk || sk)) kept[kept.length - 1].push(" KB");
+  // Each part stays on one line; a narrow tile wraps only between them.
+  return kept.flatMap((p, i) => [...(i ? [" · "] : []), el("span", { class: "nw" }, p)]);
+}
+
+// One exam tile, drawn like a small cover: tag, name, cycle, upload icons, size bar.
 function examChip(e) {
   const kinds = [...new Set(e.documents.filter((d) => d.upload).map((d) => kindIcon(kindOf(d))))];
-  return el("a", { class: "exam-chip", href: `#/${e.id}` },
-    el("strong", {}, e.short),
-    e.sub ? el("span", {}, e.sub) : null,
+  return el("a", { class: `exam-chip cover ${colorOf(e)}`, href: `#/${e.id}` },
+    el("span", { class: "ptag", "aria-hidden": "true" }, GROUP_TAG[e.group] || "Form"),
+    el("strong", { class: "ptitle" }, e.short),
+    e.sub ? el("span", { class: "pacc" }, e.sub) : null,
     el("span", { class: "kinds", "aria-hidden": "true" }, kinds.map((k) => {
-      const node = ic(k, 17);
-      node.setAttribute("aria-hidden", "true");
       const wrap = el("span", { title: KIND_NAME[k] });
-      wrap.append(node);
+      wrap.append(ic(k, 18));
       return wrap;
     })),
-    el("span", { class: "sr-only" }, `Uploads: ${kinds.map((k) => KIND_NAME[k]).join(", ")}`),
+    el("span", { class: "bar" }, specBar(e)),
+    el("span", { class: "sr-only" }, `. Uploads: ${kinds.map((k) => KIND_NAME[k]).join(", ")}`),
   );
 }
 
@@ -137,7 +163,7 @@ function renderPicker(filter = "") {
     el("div", { class: "group" },
       el("h3", {}, ic("custom", 18), "Anything else"),
       el("div", { class: "chips" },
-        el("a", { class: "exam-chip custom", href: "#/custom" }, el("strong", {}, "Any other form"), el("span", {}, "Type in the sizes from your notice")),
+        el("a", { class: "exam-chip custom", href: "#/custom" }, ic("custom", 26), el("strong", { class: "ptitle" }, "Any other form"), el("span", { class: "pacc" }, "type in your sizes")),
       ),
     ),
   );
@@ -612,30 +638,40 @@ let cards = [];
 
 function sourceLine(exam) {
   const s = exam.source || {};
-  const parts = [];
   const label = exam.source_label || s.title || "the official notice";
-  parts.push("Rules from ", s.url ? el("a", { href: s.url, rel: "noopener noreferrer", target: "_blank" }, label) : label);
-  parts.push(`, checked ${fmtChecked(exam.checked_on || CHECKED_ON)}. `);
-  parts.push(el("strong", {}, "Always confirm with your official notification."));
-  return el("div", { class: "source" }, ic("source", 20), el("p", {}, parts));
+  return [
+    "Rules from ",
+    s.url ? el("a", { href: s.url, rel: "noopener noreferrer", target: "_blank" }, label) : label,
+    `, checked ${fmtChecked(exam.checked_on || CHECKED_ON)}. `,
+    el("strong", {}, "Always confirm with your official notification."),
+  ];
 }
 
-function showExam(title, sub, ...content) {
+// The exam page: a cover banner (tag, title, accent, kicker, bar), then the content.
+function showExam(head, ...content) {
   for (const c of cards) c.destroy();
   cards = [];
   const sec = $("#exam");
+  const banner = el("header", { class: `exam-banner cover ${head.color || "c-navy"}` },
+    el("div", { class: "in" },
+      el("span", { class: "ptag" }, head.tag),
+      el("h2", { tabindex: "-1" }, el("span", { class: "ptitle" }, head.title)),
+      head.sub ? el("p", { class: "pacc" }, head.sub) : null,
+      head.kicker ? el("p", { class: "kicker" }, head.kicker) : null,
+    ),
+    head.bar ? el("p", { class: "bar" }, head.bar) : null,
+  );
   sec.replaceChildren(
-    ...[el("div", { class: "exam-head" },
+    ...[
       el("a", { class: "back", href: "#pick", onclick: (e) => {
         e.preventDefault();
         history.pushState("", "", location.pathname + location.search);
         closeExam();
       } }, "← All exams"),
-      el("h2", { tabindex: "-1" }, title),
-      sub ? el("p", { class: "exam-sub" }, sub) : null,
-      el("p", { class: "exam-trust" }, "Your files stay on this device. Nothing is uploaded."),
-    ),
-    ...content].filter(Boolean),
+      banner,
+      el("p", { class: "exam-trust" }, ic("shield", 18), "Your files stay on this device. Nothing is uploaded."),
+      ...content,
+    ].filter(Boolean),
   );
   sec.hidden = false;
   $("#pick").hidden = true;
@@ -664,10 +700,14 @@ function openExam(exam) {
     list.append(card.root);
   }
   showExam(
-    exam.short,
-    exam.sub,
-    exam.covers?.length ? el("p", { class: "covers" }, `Covers ${exam.covers.join(", ")}.`) : null,
-    sourceLine(exam),
+    {
+      tag: `Upload rules · ${GROUP_TAG[exam.group] || "Form"}`,
+      title: exam.short,
+      sub: exam.sub,
+      kicker: exam.covers?.length ? `Covers ${exam.covers.join(", ")}` : null,
+      bar: sourceLine(exam),
+      color: colorOf(exam),
+    },
     exam.confidence === "low"
       ? el("p", { class: "caveat" }, "We couldn't confirm every number from the official notice. Check it before you upload.")
       : null,
@@ -743,8 +783,14 @@ function openCustom() {
     el("label", { class: "toggle" }, el("input", { type: "checkbox", onchange: (e) => (val.strip = e.target.checked) }), el("span", {}, "Print name and date on the photo")),
     el("button", { class: "btn primary", type: "submit" }, "Use these rules"),
   );
-  showExam("Any other form", "Type in the numbers from your form's notice",
-    el("p", { class: "covers" }, "Leave a box empty if the notice doesn't say."),
+  showExam(
+    {
+      tag: "Upload rules · your notice",
+      title: "Any other form",
+      sub: "type in the sizes yourself",
+      bar: "Use the numbers from your form's notice. Leave a box empty if it doesn't say.",
+      color: "c-slate",
+    },
     form,
     slot,
   );
@@ -792,7 +838,7 @@ function paintTheme() {
   btn.setAttribute("aria-label", label);
   btn.title = label;
   btn.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${dark ? THEME_ICONS.sun : THEME_ICONS.moon}</svg>`;
-  $('meta[name="theme-color"]').content = dark ? "#13120f" : "#f6f5f1";
+  $('meta[name="theme-color"]').content = dark ? "#0e1a2e" : "#f3eee3";
 }
 
 $("#theme").addEventListener("click", () => {

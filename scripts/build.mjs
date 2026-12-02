@@ -22,7 +22,9 @@ await cp(new URL("LICENSE", pdfjs), new URL("vendor/LICENSE-pdfjs.txt", out));
 const precache = [
   "./",
   ...[...web, ...src].filter((f) => /\.(html|css|js|svg|webmanifest|png)$/.test(f) && f !== "vercel.json"),
-  "fonts/bricolage-grotesque.woff2",
+  "fonts/anton.woff2",
+  "fonts/charis-bold-italic.woff2",
+  "fonts/courier-prime-bold.woff2",
 ];
 const hash = createHash("sha256");
 for (const f of precache.slice(1)) hash.update(await readFile(new URL(f, out)));

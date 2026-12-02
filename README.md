@@ -37,7 +37,7 @@ Rules change every cycle. If your notice differs, use **Any other form**, and pl
 
 ## How it's built
 
-Plain ES modules, no framework, no runtime dependencies except a self-hosted [pdf.js](https://github.com/mozilla/pdf.js) loaded only when you open a PDF. Headings use [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) (SIL Open Font License), also self-hosted, so the page never calls a font CDN.
+Plain ES modules, no framework, no runtime dependencies except a self-hosted [pdf.js](https://github.com/mozilla/pdf.js) loaded only when you open a PDF. The look follows the Ticker Taal cover style: [Anton](https://github.com/googlefonts/AntonFont) for condensed headlines, [Charis SIL](https://software.sil.org/charis/) bold italic for the accent lines and [Courier Prime](https://github.com/quoteunquoteapps/CourierPrime) for the tags, all under the SIL Open Font License and self-hosted, so the page never calls a font CDN.
 
 ```
 src/fit.js        size search: quality, then smaller or larger pixel sizes, then padding
