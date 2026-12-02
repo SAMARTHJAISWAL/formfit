@@ -19,6 +19,7 @@
 - **Name and date on the photo** for forms that require it.
 - **Certificates to one PDF** from phone photos or existing PDFs, under the size limit, with optional black and white.
 - **Any other form**: type in the numbers from your notice.
+- **Light and dark mode**: follows your system, with a toggle in the header that remembers your choice.
 - **Private by construction**: static files, no server code, no analytics, and a Content-Security-Policy that only lets the page talk to its own origin. It works offline after the first visit.
 
 ## Exams covered
@@ -65,6 +66,7 @@ cd scripts/e2e
 uv run --with pillow python fixtures.py .
 uv run --with playwright --with pillow --with pypdf python e2e.py ../../_site
 uv run --with playwright python offline.py ../../_site   # service worker + offline
+uv run --with playwright python theme.py ../../_site     # light/dark toggle
 ```
 
 To update an exam: edit its entry in `data/sources/`, adjust the curation in `scripts/presets.mjs` if needed, then run `node scripts/presets.mjs && npm test`.

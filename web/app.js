@@ -709,6 +709,36 @@ $("#q").addEventListener("keydown", (e) => {
 });
 window.addEventListener("hashchange", route);
 window.addEventListener("popstate", route);
+// ---------- light / dark ----------
+
+const THEME_ICONS = {
+  // Shown while dark: switch to light.
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  // Shown while light: switch to dark.
+  moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/>',
+};
+const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+const themeNow = () => document.documentElement.dataset.theme || (darkQuery.matches ? "dark" : "light");
+
+function paintTheme() {
+  const dark = themeNow() === "dark";
+  const label = dark ? "Switch to light mode" : "Switch to dark mode";
+  const btn = $("#theme");
+  btn.setAttribute("aria-label", label);
+  btn.title = label;
+  btn.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${dark ? THEME_ICONS.sun : THEME_ICONS.moon}</svg>`;
+  $('meta[name="theme-color"]').content = dark ? "#13120f" : "#f6f5f1";
+}
+
+$("#theme").addEventListener("click", () => {
+  const next = themeNow() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  store.set("theme", next);
+  paintTheme();
+});
+darkQuery.addEventListener("change", paintTheme);
+paintTheme();
+
 renderPicker();
 route();
 
