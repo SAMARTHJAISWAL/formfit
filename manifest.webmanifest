@@ -1,0 +1,11 @@
+{
+  "name": "formfit — exam form photo and signature resizer",
+  "short_name": "formfit",
+  "description": "Photo, signature, thumb impression and certificate PDFs at the exact size each exam form wants. Works offline; nothing is uploaded.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#1b4dd8",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
