@@ -18,7 +18,7 @@ else:
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     BASE = f"http://127.0.0.1:{srv.server_port}/"
 
-LIGHT, DARK = "rgb(243, 238, 227)", "rgb(14, 26, 46)"
+LIGHT, DARK = "rgb(246, 245, 241)", "rgb(19, 18, 15)"
 fails = []
 def check(cond, msg):
     print(("ok   " if cond else "FAIL ") + msg)

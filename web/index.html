@@ -12,12 +12,11 @@
   <meta property="og:url" content="https://getformfit.vercel.app/">
   <link rel="canonical" href="https://getformfit.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#f3eee3">
+  <meta name="theme-color" content="#f6f5f1">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <script src="theme.js"></script>
-  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/charis-bold-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,9 +32,8 @@
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <span class="ptag">Upload check · 20 exams + PAN</span>
         <p class="eyebrow">For SSC, UPSC, IBPS, SBI, RRB, NEET, JEE, CUET, GATE, CAT and more</p>
-        <h1><span class="ptitle">Exam form uploads</span><span class="pacc">that pass, first try.</span></h1>
+        <h1>Exam form uploads that pass, <span class="hl">first try.</span></h1>
         <p class="lede">Pick your exam, add your photo, signature, thumb impression or certificates, and download files at exactly the KB, pixel size and format the form asks for.</p>
         <div class="hero-cta">
           <a class="btn primary big" href="#pick">Pick your exam</a>
@@ -49,43 +47,28 @@
         </ul>
       </div>
 
-      <figure class="demo cover c-teal" aria-label="Example: a 3.1 MB phone photo becomes a 34.2 KB, 200 by 230 pixel JPG that passes the IBPS photo rules.">
-        <div class="demo-top" aria-hidden="true">
-          <span class="ptag">Upload check · IBPS photo</span>
-          <p class="demo-k">Phone photo: 3.1 MB · the form allows 20–50 KB</p>
-          <p class="ptitle">IBPS photo</p>
-          <p class="pacc">passes first try</p>
+      <figure class="demo" aria-label="Example: a 3.1 MB phone photo becomes a 34.2 KB, 200 by 230 pixel JPG that passes the IBPS photo rules.">
+        <div class="demo-row demo-before" aria-hidden="true">
+          <div class="art art-big"><span class="art-body"></span><span class="art-face"></span><span class="art-hair"></span></div>
+          <div>
+            <p class="demo-k">Photo from your phone</p>
+            <p class="demo-v">3.1 MB · 3024 × 4032 px</p>
+            <p class="demo-no">✗ Rejected: too big</p>
+          </div>
         </div>
-        <div class="demo-art" aria-hidden="true">
-          <svg viewBox="0 0 300 250">
-            <ellipse cx="150" cy="236" rx="110" ry="10" fill="#03100f" opacity=".45"/>
-            <g transform="rotate(-3 150 115)">
-              <rect x="82" y="18" width="136" height="178" rx="6" fill="#fffdf7"/>
-              <rect x="92" y="28" width="116" height="134" fill="#dbe6ee"/>
-              <path d="M98 162c4-30 26-42 52-42s48 12 52 42z" fill="#2f3e5c"/>
-              <rect x="140" y="104" width="20" height="20" fill="#c68f6b"/>
-              <ellipse cx="150" cy="86" rx="25" ry="31" fill="#c68f6b"/>
-              <path d="M124 82c0-22 11-32 26-32s26 10 26 32c-6-9-15-12-26-12s-20 3-26 12z" fill="#1f1a17"/>
-              <rect x="92" y="168" width="116" height="20" fill="#fffdf7"/>
-              <rect x="112" y="174" width="76" height="4" rx="2" fill="#13213c" opacity=".6"/>
-              <rect x="126" y="181" width="48" height="3" rx="1.5" fill="#13213c" opacity=".35"/>
-            </g>
-            <g fill="none" stroke="#ffd45a" stroke-width="6" stroke-linecap="round">
-              <path d="M64 30V6h24M212 6h24v24M236 186v24h-24M88 210H64v-24"/>
-            </g>
-            <g transform="translate(232 176)">
-              <circle r="30" fill="#2fbf71"/>
-              <path d="m-13 1 9 9 17-19" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-            <g transform="translate(46 188) rotate(-7)">
-              <rect x="-40" y="-26" width="92" height="50" rx="6" fill="#fffdf7"/>
-              <circle cx="-30" cy="-1" r="4" fill="#0f5566"/>
-              <text x="8" y="2" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="24" fill="#061820">34.2 KB</text>
-              <text x="8" y="17" text-anchor="middle" font-family="'Courier Prime', monospace" font-weight="700" font-size="9" letter-spacing="1" fill="#0f5566">200 × 230 PX</text>
-            </g>
-          </svg>
+        <div class="demo-arrow" aria-hidden="true"><span>formfit</span></div>
+        <div class="demo-row demo-after" aria-hidden="true">
+          <div class="crop-marks"><div class="art"><span class="art-body"></span><span class="art-face"></span><span class="art-hair"></span></div></div>
+          <div class="demo-out">
+            <p class="demo-k">IBPS photo · JPG</p>
+            <p class="demo-v">34.2 KB · 200 × 230 px</p>
+            <div class="meter demo-meter">
+              <div class="meter-track"><span class="meter-ok"></span><span class="meter-dot"></span></div>
+              <div class="meter-scale"><span>20 KB</span><span>50 KB</span></div>
+            </div>
+            <p class="demo-yes">✓ Ready to upload</p>
+          </div>
         </div>
-        <p class="bar">3.1 MB → <b>34.2 KB</b> · 200 × 230 px · ✓ ready</p>
       </figure>
     </section>
 
@@ -96,7 +79,7 @@
     </ol>
 
     <section id="pick" class="pick" aria-labelledby="pick-h">
-      <h2 id="pick-h"><span class="ptitle">Which form</span> <span class="pacc">are you filling?</span></h2>
+      <h2 id="pick-h">Which form are you filling?</h2>
       <div class="search">
         <input id="q" type="search" placeholder="Search: SSC, NEET, IBPS, UPSC, PAN…" autocomplete="off" aria-label="Search exams">
       </div>
@@ -107,7 +90,7 @@
     <section id="exam" class="exam" hidden aria-live="polite"></section>
 
     <section id="faq" class="faq" aria-labelledby="faq-h">
-      <h2 id="faq-h"><span class="ptitle">Questions</span> <span class="pacc">before you upload</span></h2>
+      <h2 id="faq-h">Questions</h2>
       <details open>
         <summary>Is it really private?</summary>
         <p>Yes. The page is plain files with no server code. Its security policy only lets it load its own files, so your browser would block any attempt to send your documents somewhere. After the first visit it works offline: turn on airplane mode and try it.</p>

@@ -13,7 +13,6 @@ const PATHS = {
   documents: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.6-2 3-2s2.4.6 3 2M14.5 10h4M14.5 13.5h4"/>',
   custom: '<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
   source: '<path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/><path d="m9 15 2 2 4-4.5"/>',
-  shield: '<path d="M12 2.5 4.5 5.5v6c0 4.8 3.2 8.9 7.5 10.5 4.3-1.6 7.5-5.7 7.5-10.5v-6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/>',
   arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
 };
 
